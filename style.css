@@ -118,9 +118,12 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .tp-piebox { max-width: 560px; margin: 0 auto; }
 
 /* Quality review button + state */
-#quality-btn { padding: 0.55rem 1rem; border-radius: 8px; border: 2px solid #7c3aed; background: #fff; color: #0f172a; font-weight: 600; font-size: 1rem; cursor: pointer; margin-right: 0.5rem; }
+/* Quality + Further research buttons: no author sizing — they render at the
+   browser default button size, exactly matching #supporting-btn
+   (Damoni, Nov 28, 2026: supporting button size is the right size). */
+#quality-btn { background: #fff; color: #0f172a; cursor: pointer; margin-right: 0.5rem; }
 #quality-btn.quality-on { background: #ede9fe; }
-#research-btn { padding: 0.55rem 1rem; border-radius: 8px; border: 2px solid #0e7490; background: #fff; color: #0f172a; font-weight: 600; font-size: 1rem; cursor: pointer; margin-right: 0.5rem; }
+#research-btn { background: #fff; color: #0f172a; cursor: pointer; margin-right: 0.5rem; }
 #research-btn.research-on { background: #cffafe; }
 
 /* Sync bar */
