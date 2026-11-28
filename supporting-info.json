@@ -1,0 +1,1583 @@
+{
+ "ff-reasoning-deductive.json": {
+  "Deductive Reasoning 1": {
+   "what": "Deductive reasoning questions give you a written RULE and a short situation. Your job is to apply the rule exactly as written to the situation and pick the answer the rule forces — nothing outside the rule counts.",
+   "details": [
+    "Use only the rule in front of you. Outside knowledge and what seems fair are traps.",
+    "Watch stacked conditions: the employee-class questions give each class its own permissions plus every lower class's permissions, so work out the lowest class that covers everything the person can do.",
+    "Definitions decide whole questions: two suites in one building occupied by one family fail the printed definition of a dwelling unit, even though it sounds like a home.",
+    "Exact wording matters: a threat to sue is not a threat of physical harm, so the security-officer rule does not trigger — the keyed answer is to do nothing.",
+    "Long procedure questions (the MI-12 file labels) are solved by tracking dates: a label can only change when the rule's timing allows it, and three months had not passed yet."
+   ]
+  },
+  "Deductive Reasoning 2": {
+   "what": "This set mixes rule-application with scoring and pay tables. You classify a case under a printed rule (felony degrees, crime definitions), or you run numbers through a points or pay table exactly as the table is written.",
+   "details": [
+    "Felony questions: classify the crime first, then test each answer against that degree's prison range and fine cap — ranges overlap, so more than one degree can be possible.",
+    "A deadly weapon shown during the offence lifts a state jail felony to third-degree punishment; that one clause changes several answers.",
+    "Definition questions (battery, embezzlement, selective enforcement) turn on one required element: entrusted property for embezzlement, unlawful force for battery, inconsistent enforcement for selective enforcement.",
+    "Applicant scoring: convert each test result to points from the bands, add the three scores, and compare totals — the highest total gets the job.",
+    "Responder-table questions: add across the row (police + firefighters + paramedics) before comparing situations."
+   ],
+   "economics": "Two blocks run on money rules. Firefighter applicants are ranked by a points table: aptitude bands worth 0–20 points, interview worth 0–12, and the physical test worth −10 to 13, so a weak physical score can erase a strong written one. Overtime pay is tiered on top of a 173-hour full-time month: hours past 173 pay at 1.25× the wage for the first 20, then 1.5×, 1.75×, and 2× — the higher rate applies only to the hours inside each tier, never to the whole salary."
+  },
+  "Deductive Reasoning Practice Test 1": {
+   "what": "A long reference passage gives the fire classes (A, B, C, D, K), their symbols, the right extinguishing agents, and the light / ordinary / extra hazard levels for areas. Every question asks you to match a new scenario back to that passage.",
+   "details": [
+    "Class A: ordinary combustibles (wood, paper, cloth, rubber) — green triangle; water or wet/dry chemical works.",
+    "Class B: flammable liquids and gases (gasoline, paint, glue, cooking gas) — red square; dry chemical or carbon dioxide, never water.",
+    "Class C: live electrical equipment — blue circle; only non-conducting agents (dry chemical or CO2). Class D: combustible metals — yellow decagon. Class K: cooking oils and fats in cooking appliances.",
+    "Hazard levels grade the area, not the fire: light (offices, classrooms), ordinary (malls, workshops, parking garages), extra (aircraft servicing, painting, storage) — an aircraft garage marked 'light hazard' is the classic wrong pairing.",
+    "Match the burning material, not the location: glue and paint cans burning inside a cardboard factory make that fire Class B."
+   ],
+   "science": "The agent rules follow from how each fuel behaves. Water cools ordinary Class A fuel below its ignition point, which is why it works there. On burning liquids, water sinks under the fuel and can spread the fire instead of smothering it, so Class B fires are cut off from oxygen with dry chemical or carbon dioxide. On live electrical equipment the agent must not conduct electricity back to the operator, which is why Class C allows only non-conducting agents like CO2 and dry chemical."
+  },
+  "Deductive Reasoning Practice Test 2": {
+   "what": "Four reference passages — burn degrees, arson degrees, the material safety data sheet (MSDS), and fire apparatus types — each followed by questions that match a scenario to the passage's definitions and treatments.",
+   "details": [
+    "Burns: first-degree damages only the epidermis (red, painful); second-degree reaches the dermis (blistered); third-degree destroys deeper tissue, may look white or charred, and always scars.",
+    "Third-degree burns cannot be treated at home even under 10% of the body, and may feel painless because the nerves themselves are damaged.",
+    "Arson grading turns on occupancy, ownership, and intent: burning an occupied building is first-degree; burning your own insured car for the payout is third-degree arson, a Class 4 felony under the passage.",
+    "MSDS questions test what the sheet's sections hold and what can be deduced: a stable substance's Reactivity Data lists no known reactive materials; a section stays empty when the text gives no information for it.",
+    "Apparatus questions: match the vehicle to its stated job — tanker trucks haul water where hydrants are lacking, hydraulic platforms reach high floors, and a water tanker is the wrong tool at an electrical fire."
+   ],
+   "science": "Burn depth is the mechanism behind every treatment answer. The epidermis is the thin outer layer, so first-degree burns hurt but heal fast. Second-degree burns reach the dermis, where fluid collects as blisters. Third-degree burns destroy the full skin thickness and the nerve endings inside it — that is why the worst burns can be dry, white or charred, and painless, why infection risk forces intravenous antibiotics in a sterile setting, and why the damaged tissue always heals with scarring."
+  }
+ },
+ "ff-reasoning-inductive.json": {
+  "Inductive Reasoning 1": {
+   "what": "Inductive questions give you raw material — witness accounts, a coded log, a staffing rule — and ask what pattern or conclusion the evidence supports. Nothing is stated outright; you build the answer from the pieces.",
+   "details": [
+    "Witness questions: draw the scene. Four accounts of one accident are combined into a single diagram before any single question can be answered.",
+    "Coded-log questions: find the code's meaning in the key first (1 = a clinic visit, 4000 = referral to a specialist, 5000 = referral to ICU), then count or compare its appearances in the log.",
+    "Compare like with like: the 'what was different' question is solved by lining up two dates and marking which codes match and which changed.",
+    "Staffing questions: apply the rest rule to the whole window — with three shifts a day and two shifts of rest after each shift worked, the minimum crew comes out at 135 firefighters."
+   ]
+  },
+  "Inductive Reasoning 2": {
+   "what": "This set works from charts and witness accounts: a line chart of monthly arson and electrical fires, five accounts of a building fire, and a conference-room booking table. You read trends, totals, and cross-check statements against each other.",
+   "details": [
+    "Trend questions are about direction between named months only: both lines fall steadily from February to April, even though each line rises in other months.",
+    "'First half of the year' means January to June — comparing July to January is the planted mistake.",
+    "Extend a trend by its amount, not its shape: electrical fires rose by 5 from May to July, so the same rate adds 5 more by September.",
+    "Witness questions: chain the accounts together — one witness's floor count fixes where the fire started (2nd floor, spreading to the 3rd), and naming who called 911 explains why (he saw the hazard before the fire).",
+    "Table questions: totals first (Wednesday's participants sum to 525 before any percentage), and 'most popular slot' means the average across both days, not the single biggest booking."
+   ]
+  },
+  "Inductive Reasoning 3": {
+   "what": "Table-and-chart work with fire-service data: a pump-pressure table by hose length and flow, two pie charts of California fire incidents for 2012 and 2013, and an office-supply inventory table with pack sizes and prices.",
+   "details": [
+    "Pump table: pressure rises with hose length at a steady step — for the 2-inch fog-nozzle handline at 250 GPM it climbs 25 PSI per extra 50 feet; scan whole columns to find the last one under a pressure cap.",
+    "Combination questions: add the PSI of every line in the setup and keep the total under the pump's 600 PSI maximum.",
+    "Pie charts are shares, not counts: residential fires halving from 12% to 6% is a 50% drop in share, and a count needs the total (5% of 22,000 incidents = 1,100 wildfires).",
+    "Carry a change forward at the same rate: wildfires fell 2 points from 2012 to 2013, so the same rate puts them at 1% in 2014.",
+    "Inventory questions: order = projected − current, then round up to whole packs; packs cannot be split between departments unless the question says redistribution is allowed."
+   ],
+   "science": "The pump table is friction loss made visible. Water moving through a hose drags against the hose wall, and that drag eats pressure: the longer the hose and the faster the flow, the more pressure the pump must add just to deliver the same water at the nozzle. That is why every row of the table climbs as length grows, why the climb is a steady step for a fixed flow rate, and why a weak pump limits how much hose you can lay."
+  },
+  "Inductive Reasoning 4": {
+   "what": "This set tests judgement over longer material: two 'which witness is most likely correct' puzzles, a seven-question incident report about a gasoline tanker crash, and a bar graph of Chicago and New York police budgets.",
+   "details": [
+    "Witness puzzles: the correct account is the one whose details agree with the majority — line the four versions up and find where one detail breaks from the other three.",
+    "Incident-report questions are inference, not recall: a team's mission is read off its actions (Alpha placed apparatus, controlled the SUV fire, removed the door — extrication and rescue).",
+    "Direction traps: a north wind blows toward the south, so an evacuation 'against the wind' moved people north, toward Main Street.",
+    "Only what the passage supports: the SUV victims must be alive because the passage's single death is tied to the explosion, which happened after they reached the hospital.",
+    "Bar-graph values are marked 'about': compare bar heights year to year for steady falls, and add both cities' bars before claiming a highest total (2004 tops 200 million combined)."
+   ]
+  }
+ },
+ "ff-reasoning-logical.json": {
+  "Logical Reasoning 1": {
+   "what": "Each item gives FACTS and a CONCLUSION. You decide one of three verdicts: the facts prove the conclusion, the facts disprove it, or the facts do neither — they leave it open.",
+   "details": [
+    "'Neither' is the answer whenever the numbers leave a range open: Dana has less than twice Catherine's $20, so she may be above or below $20 — nothing is forced.",
+    "Chain the if-then facts in order: Tom stayed away only if Ursula went; Ursula went only if Roger went; Roger going means Samantha went and is tired the next morning.",
+    "Do the arithmetic the facts hide: four scores averaging 82 total 328, which caps Tessa's lowest score and forces Wendy's score to at least the average.",
+    "Use the facts' own world, not real-world habits: on the planet Glorp, the name Angela has three syllables, so the child is male whatever the name suggests on Earth.",
+    "'Within three days' does not prove 'within two days' — a conclusion stronger than the facts is never proven."
+   ]
+  },
+  "Logical Reasoning 2": {
+   "what": "Short fact lists followed by 'which statement MUST be true?' Only one choice is forced by the facts; the rest may be possible, but possible is not enough.",
+   "details": [
+    "The reliable pattern is class membership: Abby works for the Foreign Relations unit, and unit staff work nights weekly — so Abby works nights weekly. Harry is a nurse, nurses are not blond — so Harry is not blond.",
+    "Ignore facts that do not connect: that Jane is a saleswoman, or that Jessica used to work nights, adds nothing to what must be true.",
+    "Rewrite double negatives as positives before judging: 'no demons who do not have pointed ears' simply means every demon has pointed ears.",
+    "Scheduling items are constraint puzzles: fix the forced placements first (who can only speak on day 2, who cannot speak midday) and count what slots remain — sometimes the maximum left for a speaker is zero.",
+    "A statement with 'may' in it can still be the must-be-true answer when its second half is forced by a fact, as with the apples and their grains."
+   ]
+  },
+  "Logical Reasoning 3": {
+   "what": "These items test set logic and family relations: 'all / some / none' statements drawn as nested groups, percentage statements that force overlaps, and kinship chains where only some links are actually given.",
+   "details": [
+    "Nested 'all' statements chain cleanly: all nice people are psychologists, all psychologists are scientists, so all nice people are scientists.",
+    "Negative phrasing hides the same nesting: 'no dancers that aren't slim' means all dancers are slim, and with all singers inside the dancers, all singers are slim.",
+    "'Some' proves only existence inside the overlap: some materials are solid and all materials are degradable, so some solids are degradable — nothing about all solids.",
+    "Percentages over 100% force an overlap: 60% red plus 50% big cabbages means some red cabbages must be big, so 'no red cabbages were big' must be false.",
+    "Kinship items punish assumptions: Dan and Guy are brothers, but the facts never say they share both parents, so statements built on shared parents are not definitely true."
+   ],
+   "science": "The principle beside these questions is set inclusion — the same nesting a Venn diagram draws. When one group sits wholly inside another, everything true of the outer group is true of the inner one, which is why the 'all' chains work. Percentages use the arithmetic version of the same idea: if two shares of one whole add to more than 100%, the groups cannot be separate — the excess is a forced overlap, and any statement denying that overlap must be false."
+  }
+ },
+ "ff-reasoning-ordering-sensitivity.json": {
+  "Information Ordering 1": {
+   "what": "You are given the steps of a procedure out of order and must rebuild the one logical sequence — or apply a printed rule to a situation and pick the action the rule requires.",
+   "details": [
+    "Anchor on the forced first step: a drowning rescue starts with alerting others to call for help; a crime scene starts with securing and protecting the scene, before any survey or search.",
+    "Then chain cause and effect: get the flotation device before swimming out, place it between you and the victim before reaching them, and give medical aid only after the victim is brought to safety.",
+    "Preparation steps precede the act: for fingerprints, position the card and wash the subject's hands before any finger is rolled, and the subject looks away before rolling, not after.",
+    "Hazards set the order: identify the waste before choosing its container, and rinse and dry the container before pouring waste in.",
+    "Rule items: match the trigger exactly — the fire plan says activate the alarm on any sign of fire, before starting the rest of the procedure."
+   ]
+  },
+  "Information Ordering 2": {
+   "what": "Ordering applied to mixed material: step sequences (document destruction, CPR, a mercury spill), rankings by seriousness or priority, and 'what comes next' questions inside fixed written procedures.",
+   "details": [
+    "Checks come before the act: a document's retention time and legal holds are verified, and destruction is authorized, before anything is recorded or disposed of.",
+    "Life before property, in that order: hostage priorities run evacuate hostages, protect personnel, apprehend the suspect, protect property, and inform families last.",
+    "Severity rankings follow harm and corruption: accepting a bribe outranks sleeping on patrol, which outranks gossip, a dress-code breach, and simple lateness.",
+    "Evidence strength is ranked by directness: a bruise and fresh blood on the victim outrank a suspect's drinking, a crying baby, and a messy room.",
+    "Procedure questions are answered from the written steps, not habit: if the reception center cannot accept the inmate, the rule sends the county to the Intake Control Unit for an alternate center — and at a vehicle extrication, controlling the scene and diverting traffic comes first."
+   ]
+  },
+  "Information Ordering 3": {
+   "what": "Fire-service sequences dominate this set: positioning an apparatus, making a window entry, a trapped-victim vehicle rescue, and two first-person incident accounts whose sentences must be put back into story order.",
+   "details": [
+    "Apparatus positioning: slow down and size up the scene, evaluate, drive to the best attack position, then secure the truck (park brake, chocked wheels, cones) before making water-supply connections.",
+    "Window entry: get permission and full PPE on first, place and climb the ladder, clear all glass from the window, check the floor's integrity, then enter and locate the door before checking the hallway.",
+    "A low window changes the sequence: at about 4 feet off the ground the ladder step drops out as unnecessary.",
+    "Vehicle rescue order: notify the dispatcher, protect the victim with a blanket or sheet, check under the vehicle for victims, stabilize, cut the Nader pin, and remove the door last.",
+    "Narrative items: rebuild the story from time markers and references (arrive, meet, enter), then before/after questions are simple lookups in the finished order."
+   ]
+  },
+  "Information Ordering 4": {
+   "what": "A mixed set: repeated sequences from earlier sets (toxic waste, CPR, mercury spill), a suicide-threat response sequence, an incident-briefing narrative, fire-service tactical priorities, and an eyewitness testimony to reorder.",
+   "details": [
+    "Tactical priorities are fixed: make sure all people are in a place of safety first, then exposures, stabilization, extinguishment, overhaul, ventilation — and property conservation (salvage) only after every other tactical process is complete.",
+    "Suicide-threat sequence: secure the scene before approaching; approach and introduce yourself, assess the person's physical condition, listen calmly, take unobtrusive control, and reassure him last that he did the right thing.",
+    "Some questions test the meaning of a step, not its place: a self-inflicted injury is noticed during the step that assesses the person's physical condition.",
+    "Order violations are spotted by comparing what a team did against the required list — reevaluating the incident before preventing civilians from entering is carrying out step 5 before step 4.",
+    "As in the other ordering sets, build the full sequence once; every before/after question after that is a lookup, not a new puzzle."
+   ]
+  },
+  "Problem Sensitivity 1": {
+   "what": "Problem sensitivity means spotting the one detail that breaks a rule. Each item prints a RULE and a set of actions or records; you find which one violates it, or which described action was actually correct.",
+   "details": [
+    "Compare the action against the rule word by word: a .22 rimfire is allowed only with rubber, sand, or rock-salt ammunition, so firing .22 Short ammunition is the violation.",
+    "Caliber wording is a trap: the raccoon rule allows .17 or .22 rimfire handguns — a .17 centerfire handgun breaks it even though the caliber number matches.",
+    "Time rules are arithmetic: daily rest means 11 hours between working days, so finishing at 10:00 PM and starting at 6:00 AM leaves only 8 and violates the rule.",
+    "Notice periods scale with the request: leave needs notice at least twice the length of the leave, so 6 days of leave asked on November 5 for November 15 is too late.",
+    "Jurisdiction and routing count as violations too: one agency branch cannot decide another branch's records, and an injury found on a night check belongs in the ESL with only a reference in the nightly log."
+   ]
+  },
+  "Problem Sensitivity 2": {
+   "what": "Most of this set gives four witness descriptions of the same suspect or event and asks which witness has the problem — the account that clashes with what the other three agree on.",
+   "details": [
+    "Build the consensus first: list what three witnesses agree on (build, clothing, car, plate letters), then find the one account that breaks it.",
+    "A single hard contradiction outweighs small slips: three witnesses put brass knuckles on the suspect, so the account describing gloves instead is the problem, even though the explanation notes knuckles could be worn over gloves.",
+    "Order slips are weaker than content slips: a witness who swaps two letters of a plate that everyone else reports the same way is less suspect than one whose plate starts differently.",
+    "Impossibility is the strongest tell: two friends both claim they picked Ryan up for the same train, so at least one account must be wrong.",
+    "The remaining items return to rule-checking: a school absence for an accountant appointment is not an excused category under the absence rule."
+   ]
+  }
+ },
+ "ff-numeracy.json": {
+  "Density, Mass and Weight": {
+   "what": "Questions built on density = mass / volume, rearranged to find whichever value is missing, plus the link between mass and weight: weight = mass x gravitational acceleration.",
+   "details": [
+    "Use the triangle: mass = density x volume, volume = mass / density. A 20 kg canister at 5 kg/litre has volume 4 litres; a 3-litre tank at 18 kg/litre has mass 54 kg.",
+    "To solve for a missing value, isolate it first: multiply both sides by the denominator, then divide by the other factor.",
+    "Weight is not mass: on the Moon gravity is 0.16 g, so a 70 kg astronaut weighs 70 x 0.16 = 11.2 in Earth-weight terms.",
+    "Watch the units asked for: the same numbers give a different answer if the question wants volume instead of mass."
+   ],
+   "science": "Mass is how much matter an object has; it stays the same everywhere. Weight is the pull of gravity on that mass, so it changes from planet to planet. Density packs the two ideas together: it says how much mass is squeezed into each unit of volume, which is why a small dense tank can outweigh a large light one."
+  },
+  "Areas of Shapes": {
+   "what": "Area questions for flat shapes, each with its own formula: triangle, parallelogram, trapezoid, rhombus and ellipse. Some questions give the area and ask you to work backwards to a missing side.",
+   "details": [
+    "Formulas: triangle = 1/2 x base x height; parallelogram = base x height; trapezoid = 1/2 x (upper base + lower base) x height; rhombus = 1/2 x diagonal1 x diagonal2; ellipse = 3.14 x r1 x r2.",
+    "For several copies of a shape, find one area then multiply: 5 parallelograms at 20 sq ft each need 100 sq ft of wood.",
+    "Working backwards means isolating the unknown: a trapezoid of 840 sq ft with bases 15 and 33 has height 840 / 24 = 35.",
+    "Two questions in this set are keyed N, meaning none of the listed values: the rhombus with diagonals 17 and 32 has area 272, which is not offered. Always finish the calculation before picking.",
+    "Compare areas as fractions when a question asks what part of a surface a shape covers: compute both areas, then divide."
+   ]
+  },
+  "Pyramids and Cylinders": {
+   "what": "Volume questions for two solids: a pyramid (volume = 1/3 x base area x height) and a cylinder (volume = 3.14 x r squared x height).",
+   "details": [
+    "Pyramid: multiply base area by height, then take a third. Base 756 sq ft and height 481 ft gives 121,212 cubic feet.",
+    "Cylinder: square the radius first, then multiply by 3.14 and the height. Radius 5 and height 28 gives 2,198 cubic inches.",
+    "To find a radius, work backwards: divide the volume by (3.14 x height), then take the square root. 1,004,800 / (3.14 x 800) = 400, so r = 20.",
+    "One pyramid question is keyed N: volume 1 with base area 3/4 gives height 4, which is not among the choices. Compute fully, then check the list."
+   ],
+   "science": "The 1/3 in the pyramid formula is real geometry: a pyramid holds exactly one third of the box-shaped prism that shares its base and height. A cylinder is the opposite case: it fills its whole circular footprint for its full height, so its volume is just base circle area (3.14 x r squared) times height."
+  },
+  "Temperature Conversions": {
+   "what": "Converting temperatures between Celsius, Fahrenheit, Kelvin, Rankine and Delisle using fixed formulas. Rankine and Kelvin are absolute scales that start at absolute zero.",
+   "details": [
+    "Rankine from Fahrenheit: add 459.67. Petrol boiling at 662.67 Rankine is 662.67 - 459.67 = 203 Fahrenheit.",
+    "Rankine from Celsius: add 273.15 first, then multiply by 1.8. Iron melting at 1,538 Celsius is (1,538 + 273.15) x 1.8 = 3,260.07 Rankine.",
+    "Kelvin from Celsius: add 273.15 only. Kentucky Lake at 300.372 Kelvin is 300.372 - 273.15 = 27.222 Celsius.",
+    "Delisle runs backwards: Celsius = 100 - Delisle x 2/3. A forecast of 102 Delisle is 100 - 68 = 32 Celsius.",
+    "To convert backwards, undo the steps in reverse order: divide by 1.8 before subtracting 273.15."
+   ],
+   "science": "Kelvin and Rankine both start at absolute zero, the point where particle motion stops. They differ only in step size: a Kelvin step equals a Celsius step, while a Rankine step equals a Fahrenheit step. That is why the Celsius-to-Rankine formula needs both the 273.15 shift and the 1.8 stretch, while Kelvin needs only the shift."
+  },
+  "Circular Arc Length": {
+   "what": "Finding the length of a slice of a circle's edge. Arc length = angle in degrees x (pi / 180) x radius.",
+   "details": [
+    "The single question: a cake of radius 15 cm cut into 30-degree slices has arc length 30 x (pi/180) x 15 = 2.5 pi cm.",
+    "The angle is a share of the full 360 degrees: 30 degrees is 1/12 of the circle, so the arc is 1/12 of the whole circumference.",
+    "Keep pi symbolic when the answer choices do: simplify the numbers first, then attach pi."
+   ]
+  },
+  "Polygon Interior Angles": {
+   "what": "The size of one inside angle of a regular polygon: interior angle = 180 x (n - 2) / n, where n is the number of sides.",
+   "details": [
+    "The single question uses a dodecagon, n = 12: 180 x 10 / 12 = 150 degrees.",
+    "The (n - 2) comes from splitting the polygon into triangles from one corner; each triangle adds 180 degrees.",
+    "Divide by n at the end because the question asks for one angle of a regular polygon, not the total."
+   ]
+  },
+  "Cuboid Surface Area": {
+   "what": "The total outside area of a box shape: surface area = 2 x (length x width + length x height + width x height).",
+   "details": [
+    "A cuboid has three pairs of matching faces, so there are only three different face areas to find; double their sum.",
+    "The single question asks for two identical toolboxes (7.78 x 21.65 x 12 inches), so double the one-box answer at the end; the keyed total is 2,086.6 square inches.",
+    "Do not confuse surface area with volume: surface area counts the skin, in square units, not the space inside."
+   ]
+  }
+ },
+ "ff-itg-a.json": {
+  "Cleaning the Station": {
+   "what": "A floor-area chart for four station rooms (changing room 70, mess room 65, gymnasium 105, shower room 40 square metres) with one rule: each bottle of cleaning solution covers 15 square metres. The questions turn room areas into bottle counts.",
+   "details": [
+    "Add the areas of the rooms named, then divide by 15: mess room + shower room = 105 / 15 = 7 bottles.",
+    "Bottles needed always round UP: 175 / 15 = 11.6 means 12 bottles, because 11 leaves floor uncleaned.",
+    "Bottles LEFT is the opposite rounding: count only full bottles remaining (2.6 left means 2 full bottles).",
+    "The gymnasium twist: weaker dilution halves coverage to 7.5 square metres per bottle, so 105 / 7.5 = 14 bottles.",
+    "Total floor area is a straight sum: 70 + 65 + 105 + 40 = 280 square metres."
+   ]
+  },
+  "Daily rates of fires by month and location, United States, 2012/13": {
+   "what": "Graphs and a table of fire counts by month and fire type (road vehicle, grassland, outdoor totals, malicious) for the US and a local area across 2012/13. The questions pull totals, peaks and lowest months from them.",
+   "details": [
+    "Totals mean adding the named months: outdoor fires in the first three months of 2013 are 489 + 580 + 822 = 1,891.",
+    "Combined types mean adding both columns for one month: October road vehicle + grassland = 77 + 132 = 209.",
+    "Highest and lowest months can be settled by estimation: April's grassland figure (374) beats the next month by almost 100, and December is lowest in both columns at once.",
+    "Read which population the question asks about: the least reported type in the US chart (malicious fires) is a different question from the local-area monthly counts."
+   ]
+  },
+  "Casualty numbers from dwelling fires": {
+   "what": "A chart of casualties from fires in dwellings by year, split by cause: misuse of equipment, faulty fuel supplies, and a yearly total. The questions add, subtract and compare across the years shown.",
+   "details": [
+    "The peak year is read straight off the totals: 2009, with 9,500 casualties.",
+    "Other causes = total minus the named causes: 2013 gives 8,400 - 2,458 - 286 = 5,656.",
+    "Multi-year questions add one cause across the years: misuse of equipment 2010-2013 is 2,409 + 2,468 + 2,613 + 2,458 = 9,948.",
+    "Difference questions use one year and two causes: 2012 misuse minus faulty fuel = 2,613 - 221 = 2,392."
+   ]
+  },
+  "Safety DVD distribution numbers last quarter": {
+   "what": "Linked tables for a fire safety DVD handout across October to December: DVDs with printed guides and with pdf guides, four distributors (Andrew, Gabby, Timothy, Paula), and fresh stock delivered into the station.",
+   "details": [
+    "Most questions need one guide type and one month, summed over all four distributors: October pdf guides = 214 + 246 + 412 + 278 = 1,150.",
+    "Stock questions use the second table: stock left = stock delivered in minus stock handed out. October pdf stock: 1,300 delivered, 1,150 handed out, 150 left, starting from zero.",
+    "The question names who counts: the month the men delivered most means Andrew and Timothy only, not all four people.",
+    "Estimation settles the biggest-month questions: December's figures are visibly the largest before you add anything."
+   ]
+  },
+  "Using breathing apparatus": {
+   "what": "Breathing apparatus air maths. Three numbers drive every question: the time the firefighter went in, the time now, and how many minutes of air the tank held at entry. From those you get air used, air left, and the time the air runs out.",
+   "details": [
+    "Air left = air at entry minus minutes used: 63 minutes in the tank, 32 minutes used, 31 minutes left.",
+    "Run-out time = time now plus air left: at 05:17 with 33 minutes of air, the tank empties at 05:50.",
+    "Split big minute counts over the hour: 79 minutes of air at 16:17 runs out at 17:36 (1 hour and 19 minutes later).",
+    "Work backwards when the question hides the start: minutes used = entry air minus air left, then add or subtract that from the clock time given."
+   ]
+  },
+  "Fire crew start time": {
+   "what": "A single time-addition question: the crew reaches the fire at 16:57, spends 8 minutes evaluating the scene and equipment, and only then starts work.",
+   "details": [
+    "Start time = arrival time plus evaluation time: 16:57 + 8 minutes = 17:05.",
+    "The 5-minute travel time is a distractor: the crew has already arrived, so it is already inside the 16:57 figure."
+   ]
+  },
+  "Fire hydrant hoses": {
+   "what": "A single hose-length question: the hydrant is 154 yards away and each hose length on the engine is 33 yards.",
+   "details": [
+    "Divide distance by hose length: 154 / 33 = 4.6 lengths.",
+    "Part lengths do not exist, so round up: 5 lengths are needed to actually reach the hydrant."
+   ]
+  },
+  "Scenario 1": {
+   "what": "A room-size table for four station rooms (lounge 45, conference room 50, lobby 75, blue room 90 square metres) with a seating rule: each standard chair takes 0.75 square metres, and 60 large chairs need 1 square metre each. The questions fit chairs and meetings into rooms.",
+   "details": [
+    "Chairs that fit = room area / 0.75, rounded DOWN: three rooms totalling 215 square metres hold 286 chairs, not 287, because part chairs do not exist.",
+    "Best room means the smallest room that still fits: 60 large chairs need 60 square metres, so the 75 square metre lobby beats the 90 square metre blue room.",
+    "A 110-seat speech needs 110 x 0.75 = 82.5 square metres, which only the blue room can hold.",
+    "Shortcuts exist: chairs needed for the lobby beyond lounge capacity = (75 - 45) / 0.75 = 40."
+   ]
+  },
+  "Scenario 2: Casualties throughout the home": {
+   "what": "A table and chart of accidental fires and their fatal and non-fatal casualties, broken down by room of the home. The kitchen starts far more fires than any other room (22,437 of 36,280), yet only 11 percent of kitchen-fire victims died in the kitchen itself.",
+   "details": [
+    "Per-1,000 rates convert to percentages by moving the decimal one place: 31 fatal casualties per 1,000 living room fires = 3.1 percent.",
+    "Aside from the kitchen means adding every other room's row: non-fatal casualties outside the kitchen total 2,866.",
+    "Kitchen versus the rest: 22,437 kitchen fires against 13,843 everywhere else, a difference of 8,594.",
+    "Use the right column: fires, fatal casualties (213 in total) and non-fatal casualties are three separate columns in the table."
+   ]
+  },
+  "Scenario 3: Using breathing apparatus": {
+   "what": "A second breathing apparatus set with the same three inputs (time in, time now, air at entry in minutes), but the questions more often hide one of them and ask you to work backwards to it.",
+   "details": [
+    "Air left = entry air minus elapsed time: in for 22 minutes with 48 minutes of air leaves 26 minutes.",
+    "Entry air = minutes used plus air left: 38 minutes used and 22 left means the tank started with 60 minutes.",
+    "Current time = time in plus minutes used: 19:45 plus 61 minutes used gives 20:46.",
+    "Time in = time now minus minutes used: 20:20 minus 30 minutes used gives a 19:50 entry."
+   ]
+  },
+  "Scenario 4: Fire hoses and pressure": {
+   "what": "Two fire-ground calculations: how many hose lengths reach a hydrant, and how much pressure the pump must supply so enough pressure survives the climb to a high floor.",
+   "details": [
+    "Lengths = distance / length per hose, rounded up: 175 / 22 = 7.9, so 8 lengths; 210 / 19 = 11.05, so 12 lengths.",
+    "Height eats pressure at the rate each question states: at 2 bar lost per 10 feet, a 55-foot climb loses 11 bar, so the pump must give 10 + 11 = 21 bar.",
+    "The second pressure question adds a friction loss per hose length (0.1 bar x 5 lengths = 0.5 bar) on top of the height loss (3.5 bar): pump at 5 + 4 = 9 bar.",
+    "Read the loss rate from the question in front of you; it is not the same in both questions."
+   ],
+   "science": "Water loses pressure as it is pushed upward because the pump is working against gravity: every extra height adds the weight of the water column below it. That height loss, plus friction loss along the hose, is why the gauge at the pump must read higher than the pressure needed at the branch."
+  },
+  "Scenario 5: Fatalities in accidental fires": {
+   "what": "A chart of fatalities in accidental fires by quarter (January-March, April-June, July-September, October-December) across several financial years. One trap runs through the set: January-March sits in its own separate year-wise column.",
+   "details": [
+    "Fewest fatalities fall in July-September, the lowest quarter in most years; the lowest full financial year is 2012-2013 (175 deaths).",
+    "Calendar-year totals mix columns: deaths in 2011 = January-March from the 2010-2011 column plus the rest of the year from 2011-2012, totalling 185.",
+    "Year comparisons need full-year sums first: 2010 totals 215 and 2012 totals 174, a difference of 41.",
+    "Estimation is the intended fast route for lowest-year questions: the 2012-2013 bars sit visibly lower than the other years."
+   ]
+  },
+  "Scenario 6: Fire safety preparation packages": {
+   "what": "Three linked stock tables for fire safety packs: stock at the start of February, new deliveries into the station, and deliveries out to private homes by four people, split into starter packs and complete packs across February to April.",
+   "details": [
+    "Per-person totals add both pack types and all months asked: Monica in March and April delivered 135 + 280 + 180 + 300 = 895 packs.",
+    "Stock left = stock in minus packs delivered out: starter packs began at 4,250 and 1,930 went out in February, leaving 2,320.",
+    "Big totals mean adding every cell for the named months: February and April home deliveries together come to 5,045 packs.",
+    "Compare like with like: in March, starter packs out (1,780) minus complete packs out (450) = 1,330 more starter packs."
+   ]
+  }
+ },
+ "ff-itg-b.json": {
+  "Pen-QRails - Track 126": {
+   "what": "A train timetable for Pen-Q Rails (Hereford and Worcester to Oxford and London) built on one promise: every route has a fixed duration, whatever the time of day. The question compares the train with John's 55-minute bus ride to Slough.",
+   "details": [
+    "This is a relevant-selection question: scan the timetable first, then pick out only the legs on John's route.",
+    "Fixed duration means one subtraction settles it: the train beats the bus by 2 minutes.",
+    "The question's invitation to calculate an average journey time is a distractor; with a fixed duration there is nothing to average."
+   ]
+  },
+  "Food Preferences of US Immigrants": {
+   "what": "A percentage table of food preferences for 1st generation and 2nd generation immigrants: how each group splits between food from the migration country and local cuisine. The question asks which conclusion the data actually support.",
+   "details": [
+    "The figures are percentages within each group, not headcounts, and the groups' sizes, ages and survey dates are unknown.",
+    "Compare the two columns: local cuisine is preferred by 39 percent of the 2nd generation against 16 percent of the 1st; migration-country food by 43 percent against 57 percent.",
+    "Every wrong option steps outside those limits: the only supported conclusion is the cautious one, that the 2nd generation leans more towards the local food culture."
+   ]
+  },
+  "Laboratory mice inventory list": {
+   "what": "An inventory grid: mouse types as rows (including homozygous, heterozygous dominant and knockout) and laboratories as columns, Pharmacology among them. Each cell is a count of mice.",
+   "details": [
+    "Decide whether the question wants a row or a column before adding: mice released into the park = the whole Pharmacology column, 3 + 10 + 10 + 5 = 28.",
+    "Heterozygous dominant mice in all labs = one row across every lab: 12 + 9 + 16 + 10 = 47.",
+    "The shared-cage question adds two whole rows (homozygous plus knockout) across all labs: 35 mice."
+   ]
+  },
+  "UK CPI (Consumer Price Index), 2011": {
+   "what": "A month-by-month CPI index for 2011. The question asks for the month with the largest percentage increase or decrease, which is not the same as the largest point change.",
+   "details": [
+    "August and September both move by 1 index point, but August starts from the lower base (103.5), so its percentage change is bigger.",
+    "A fall from 104.5 to 103.5 is a smaller percentage than a rise from 103.5 to 104.5, even though the point change is identical.",
+    "August is the answer: always divide the change by the starting value before comparing months."
+   ],
+   "economics": "CPI, the Consumer Price Index, tracks the average price of a fixed basket of everyday goods and services. Its percentage change is the standard measure of inflation: it is used to uprate benefits and pensions, and central banks watch it when setting interest rates."
+  },
+  "Library CRM system": {
+   "what": "A code table for a library's reader-management system. Actions sit in columns (Reader's information, Transactions) and each action has a short code the librarian types in.",
+   "details": [
+    "Find the action first, then read its code off the table: code 12 changes a phone number and code 15 changes an e-mail address.",
+    "Subscription type is a Reader's information lookup, code 333; the subscription end date is the validation date, code 88.",
+    "Renewing a subscription is a Transaction, code 47G. Picking the right column is the whole skill."
+   ]
+  },
+  "Medical CRM Codes — Patient Johnny Boye": {
+   "what": "A medical code key plus one patient's dated log. The key pairs codes with meanings in column pairs: visit type, complaint, diagnosis, and referral (5000 means referral to ICU). The log records which codes fired on which date for Johnny Boye.",
+   "details": [
+    "Codes beginning with 1 mark a clinic visit: the log shows visits on February 1st, April 18th and June 25th.",
+    "Compare two dates code by code: August 2 and June 25 share 500 and 5000 but differ on visit versus call (1 vs 2) and on complaint (80 muscular pain vs 50 fracture).",
+    "Chain the columns to answer why: the ICU referral code 5000 sits on August 2, the same date as complaint code 50, a fracture."
+   ]
+  },
+  "Monthly Cost of Mobile Packages": {
+   "what": "A price table of mobile packages: four companies, three packages each, on 12-month contracts. The question asks which company is cheapest on average.",
+   "details": [
+    "Average each company's three packages before comparing: Mobility 7.0, Telep about 6.03, Red 6.5, Call.org 7.4.",
+    "Telep is cheapest on average even though it does not hold the single cheapest package (Red's 5.5).",
+    "The trap is answering from one row: the question says on average, so all three packages count."
+   ]
+  },
+  "Daily Average Number of Swimmers - Aldeburgh Beach": {
+   "what": "A bar chart of the daily average number of swimmers at Aldeburgh Beach by year, with separate bars for men and women. The question asks for the year with the fewest men.",
+   "details": [
+    "Read only the men's series (the grey bars) and find its shortest bar.",
+    "The smallest men's figure is 2003, at an average of about 20 men a day.",
+    "Ignore the women's bars and the combined height; the question is about one series only."
+   ]
+  },
+  "Sydney - London Daily Departures": {
+   "what": "A departures table for Sydney to London flights: flight numbers, departure and arrival times in GMT, with a 26-hour direct flight time (connections add 2 hours). Lydia needs the latest direct flight that lands her in London before 11:00 on April 29th.",
+   "details": [
+    "All times are already in GMT, so Sydney being GMT+10 is a distractor; do not convert anything.",
+    "Only the direct-flight columns count, because Lydia's plan is a direct flight; the connection columns are decoration.",
+    "Work backwards from the deadline: latest arrival before 11:00 minus 26 hours gives the latest usable departure, flight SLH34."
+   ]
+  },
+  "Cellular packs codes": {
+   "what": "A code grid for a mobile company: member tiers as columns (including gold, platinum and diamond) and pack types as rows (calls, data, multimedia messages). Every cell holds that tier's code for that pack.",
+   "details": [
+    "Each question is one cell lookup: A999 sits where the diamond column crosses the data pack row.",
+    "Platinum plus multimedia message pack crosses at code 8-50.",
+    "A tier's full code set is its whole column: gold members use A360, 5-10, G and 15 across the pack rows."
+   ]
+  },
+  "University applicants acceptance percentage 2000-2007": {
+   "what": "A line graph of the percentage of university applicants accepted, year by year from 2000 to 2007. The question asks for the period with the biggest increase.",
+   "details": [
+    "Biggest increase means the steepest upward slope, not the highest point on the line.",
+    "Only two periods rise at all: 2001-2002 (about 35 percent) and 2003-2004 (about 40 percent).",
+    "2003-2004 is the answer; most of the graph slopes downward, which is the trap for anyone reading heights instead of slopes."
+   ]
+  },
+  "UK population distribution": {
+   "what": "A chart of the UK population by country: England 50.43 million, Scotland 5.09, Wales 2.96 and Northern Ireland 1.72. The question applies the stated 10 percent growth per ten years to the total.",
+   "details": [
+    "Add the four countries first: the current UK total is 60.2 million.",
+    "Ten percent of 60.2 is 6.02, so expected growth is 6.0 million to the nearest decimal.",
+    "Decimal addition under time pressure is the real test here; line the decimal points up."
+   ]
+  },
+  "MEDRIA 2011 survey": {
+   "what": "A set of graphs from a company survey: employees split by sex, full-time or part-time status, and age group. The question asks for the corporation's most common employee profile.",
+   "details": [
+    "Do not sum the whole survey; narrow to the two candidate groups the graphs point to (male and female full-timers).",
+    "Compare the groups bar by bar across the age groups instead of adding long columns of numbers.",
+    "Male full-timers edge out female full-timers, so the most common profile is the male full-timer."
+   ]
+  },
+  "Calories Burned During 30 Minutes of Exercise": {
+   "what": "A table of calories burned per 30 minutes of activity, by activity and body weight. Ian and Mattie Shelby swim, dance and play tennis, and the question totals the calories they burn together per gym visit.",
+   "details": [
+    "Use their weights AFTER the weight loss: both lost 25 pounds (written out in words), so read the 175 lb column for Ian and the 150 lb column for Mattie.",
+    "The table is per 30 minutes: Ian's 60-minute swim counts double, the half hour of tennis counts once.",
+    "Adding the right cells for both people gives 1,285 calories per visit; the back-story numbers are mostly decoration."
+   ]
+  },
+  "Student Distribution According to Degrees and Departments": {
+   "what": "A table of student numbers by department and degree level. The question asks which department has the highest proportion of PhD students compared with bachelor's students.",
+   "details": [
+    "Proportion means a ratio per department: PhD numbers divided by bachelor's numbers, not the biggest raw count.",
+    "Psychology: 1.2 / 675 = about 0.0018, ahead of History (0.0012), Physics (0.00041), Finance (0.00063) and Literature (0.00025).",
+    "Finance has the most students overall, which is exactly the trap: the question is about the share, not the size."
+   ]
+  },
+  "Paris-Barcelona Daily Trains": {
+   "what": "A timetable of five daily Paris to Barcelona departures, each with a total seat count and a vacant seat count. The question asks which departure is busiest.",
+   "details": [
+    "Busiest means the smallest share of empty seats, so divide vacant by total for each train.",
+    "07:00 has 10 vacant of 300 (about 3.3 percent), the lowest share; the 12:00 and 17:00 trains both sit at 30 percent.",
+    "Raw vacancy counts mislead because the trains have different sizes (200 to 350 seats)."
+   ]
+  },
+  "Food & Drink Businesses — Consumer Demographics and Income": {
+   "what": "Two tables for a consulting project: total annual income from food and drink businesses in four cities, and the average monthly food and drink cost per person in each. The question asks which city is most populous.",
+   "details": [
+    "Almost everything in the tables is irrelevant; population is the one thing that links the two tables.",
+    "Population is roughly total income divided by cost per person: Birmingdon's ratio (75 / 35) is the only one above 2, so Birmingdon is the most populous.",
+    "The skill is choosing the two numbers that can combine, and ignoring the rest of the survey."
+   ]
+  },
+  "Monthly family expenses by economical class": {
+   "what": "A graph of monthly family spending by category (food, transport, housing and more) for three income classes: poor (15-20K), middle class (30-70K) and rich (150K+). The question asks which statement the graph supports.",
+   "details": [
+    "Test each statement against the bars one at a time; three of the four are false.",
+    "Food spending rises with income: rich families spend the most at 5,500 a month, poor families the least at 1,000.",
+    "Transport peaks in the middle class, not at either end, which kills both transport statements."
+   ]
+  },
+  "Yearly Production Across All Products": {
+   "what": "A production table: units made per product, how many were market-worthy, and each product's defective rate. The question asks which product created the most defective units.",
+   "details": [
+    "Defective units = production volume times defective rate, so both numbers matter.",
+    "Product A has both the largest production and the highest defective rate (36 percent), so it must have the most defective units without any full calculation.",
+    "When one option leads on both factors, estimation beats arithmetic."
+   ]
+  },
+  "Sales Data of BeWear Clothing Store, 2012": {
+   "what": "Graphs for a clothing store comparing, hour by hour, the share of the day's customers with the share of staff on duty, with footnotes on working days, shift length and 2011 customer numbers. The question asks when staff face the biggest share of clients.",
+   "details": [
+    "Compare the two bar sets at each hour: the pressure point is where customers most outweigh staff.",
+    "At 12:00 the customer share is at its highest while the staff share is at its lowest (a ratio of about 1.67), so noon is the answer.",
+    "The footnotes (5 working days a week, 4 weeks a month, 5-hour shifts) matter for total questions, not for this comparison."
+   ]
+  },
+  "Sales Bonus Program": {
+   "what": "A pay table for a sportswear store: every salesperson gets a base salary of 80 dollars per workday plus a fixed bonus per pair of shoes sold, with the bonus depending on the brand (Tiger 5, Adidos 10, Scratchers 5 dollars).",
+   "details": [
+    "Total pay = days x 80 plus pairs x brand bonus: Danny's 10 days with 8 Tiger, 5 Adidos and 2 Scratchers pays 800 + 40 + 50 + 10 = 900 dollars.",
+    "Work backwards from a target: a 475 dollar week needs 75 dollars of bonus over 5 days, which is 15 a day, which is 3 pairs of Scratchers at 5 dollars each.",
+    "Use the brand column named in the question; mixing bonus rates between brands is the standard error."
+   ],
+   "economics": "The bonus table is an incentive structure: the store pays different bonuses per brand, so salespeople earn more by pushing some brands than others. Base pay covers showing up; the per-pair bonus is what steers selling effort."
+  },
+  "Beta Search Engine — Addition of Indexed Pages": {
+   "what": "A graph of how many pages the Beta search engine added to its index each year. The question asks for the year in which additions decreased.",
+   "details": [
+    "A decrease shows as a downward (negative) slope on the additions graph.",
+    "Only one year slopes down: 2008.",
+    "Read the trend line, not the height: a high year can still be a falling year."
+   ]
+  },
+  "Book Sales Data": {
+   "what": "A chart of e-book sales: copies sold and price per copy for several books. The question asks which book earned the least revenue from e-books.",
+   "details": [
+    "Revenue = copies sold x price, so a book can lose on revenue through a low price even with decent sales.",
+    "Narrow the field first: The Key Is Love has the lowest price and the second-lowest quantity, so only it and The FastDiet can be last.",
+    "Compute just the finalists: The FastDiet 1,050 x 12 = 12,600 dollars; The Key Is Love 1,200 x 6.50 = 7,800 dollars, the lowest revenue."
+   ]
+  },
+  "UK's Cellular Market – 2011-2012": {
+   "what": "Line graphs of airtime tariffs for UK mobile companies from January to April. The question asks which company had the highest average rise in tariff.",
+   "details": [
+    "Average rise = (April tariff minus January tariff) divided by the 3 months between them.",
+    "Company C (the green line) rose from 0.16 to 0.22, an average of about 0.02 pounds per minute per month, the biggest rise.",
+    "Estimate from the endpoints of each line; the winner is clear before any precise division."
+   ]
+  },
+  "Coffee Maker — Compare Prices": {
+   "what": "A seller comparison table for a coffee maker: each seller's item price, delivery charges by speed, and a note that the buy-it-now discount does not apply to 24-hour delivery. The question asks for the cheapest total with 24-hour delivery.",
+   "details": [
+    "Compare total price, not shelf price: item plus the 24-hour delivery charge for each seller.",
+    "Seller totals run 88 (Seller 1), 95, 150 and 92 dollars for the first four; Sellers 1 and 6 tie cheapest at 88.",
+    "Do not apply the buy-it-now discount to a 24-hour order; the note in the question removes it."
+   ]
+  },
+  "David's Calendar": {
+   "what": "One month of David's calendar with a symbol key: asterisks are exam dates, bold dates are holidays, the pound sign marks lab dates and the caret marks papers due. Every question is a scan using one symbol.",
+   "details": [
+    "Holidays are the bold dates: the vacation runs over the 6th and 7th, so there are 2 holiday days and the last one is the 7th.",
+    "Exams are the asterisks: the second test of the month falls on the 20th.",
+    "Labs are the pound signs: there are 4 of them in the month.",
+    "Read the key at the top before scanning; each question uses a different mark."
+   ]
+  },
+  "Camel Valley Vineyard": {
+   "what": "A vineyard production table: bottles produced per wine, the percentage found defective, and the price per bottle. The question asks for the revenue from Chianti sales.",
+   "details": [
+    "Defective bottles cannot be sold: 13 percent of 5,500 Chianti bottles are defective, leaving 5,500 x 0.87 = 4,785 bottles.",
+    "Revenue = saleable bottles x price: 4,785 x 22 dollars = 105,270 dollars.",
+    "Apply the defect percentage before the price; multiplying price by the full production overstates the answer."
+   ]
+  },
+  "\"Most preferred food\" Survey": {
+   "what": "A percentage table of food preferences by sex, with a combined males-and-females column. The question asks which food females least prefer.",
+   "details": [
+    "Read the female column only and find its smallest percentage.",
+    "Hamburger is least preferred by females at 4 percent.",
+    "The combined column is the trap: it blends the men's figures into the answer."
+   ]
+  },
+  "Malcolm's Loan Comparison": {
+   "what": "A loan table: several loan courses (Standard, Graduate and others) with amounts, interest terms and a flat fee the bank charges on any course. Malcolm needs 9,500 dollars and was offered the 12-month Standard number 1 course.",
+   "details": [
+    "Compare total repaid, not the headline rate: Standard number 1 on 9,500 at 20 percent repays 9,500 + 1,900 = 11,400 dollars.",
+    "The Graduate course works out cheaper even at its minimum loan of 10,000 dollars; the difference is the maximum saving, 400 dollars.",
+    "The flat fee is the same on every course, so it cancels out of the comparison."
+   ],
+   "economics": "Interest is the price of borrowing: the same debt can cost very different amounts depending on the rate and term attached to it. The honest comparison between loans is always the total amount repaid, principal plus interest plus fees, never the monthly figure alone."
+  },
+  "Bus Line 25 Schedule": {
+   "what": "A bus timetable for line 25: departure and arrival times at each stop along the route. The question asks for the journey time from Port Authority to Tompkin's Park.",
+   "details": [
+    "Stay in the line 25 column and subtract: the bus leaves Port Authority at 05:43 and reaches the park at 06:15.",
+    "06:15 minus 05:43 is 32 minutes.",
+    "Other lines and other stops in the table are decoration; the question names both ends of the trip."
+   ]
+  },
+  "Medical CRM Codes": {
+   "what": "The same medical code system as the Johnny Boye block: a key pairing codes with meanings (complaints, diagnoses, referrals) and a dated patient log. This single question chains two lookups together.",
+   "details": [
+    "First find the complaint code: a sore throat is code 20 in the complaint columns.",
+    "Then find that code in the log (February 1st) and read across to the diagnosis code, 100.",
+    "Code 100 in the diagnosis columns is a viral infection."
+   ]
+  },
+  "Mrs. Nut — Nut Prices Survey": {
+   "what": "A market survey table: nut types (chestnuts, hazelnuts, walnuts) priced per pack at several Sunday-market stores. Mrs. Nut needs 100 grams of each nut, but 200 grams of chestnuts, her favourite.",
+   "details": [
+    "Only three stores stock all three nuts; stores missing a nut cannot be the answer however cheap they look.",
+    "Scale each price to the amount actually bought: at We Are Nuts, 200 g chestnuts 1.40 plus 100 g hazelnuts 0.90 plus 100 g walnuts 2.80 totals 5.10 dollars, the lowest full basket.",
+    "Forgetting the double chestnuts is the planted trap: it makes the Nut-ural store look cheapest when it is not."
+   ]
+  },
+  "Shopin' Packs — Annette's Party Snacks": {
+   "what": "A snack pack price list with discounts for buying packs instead of single units. Annette needs snacks for her son's birthday party: about 15 guests, two snacks each, at least three kinds, and nothing left over.",
+   "details": [
+    "Count the eaters first: son plus 15 guests is 16 people (Annette does not eat), so exactly 32 snacks are needed.",
+    "At least three kinds does not mean equal amounts: the cheapest basket leans hard on the best-value pack and tops up with two single snacks of other kinds.",
+    "The minimum spend works out at 13.50; any basket with leftovers or only two kinds breaks the conditions."
+   ]
+  },
+  "Social Networking - United Kingdom": {
+   "what": "Tables and a graph on UK social networking: accounts by platform and average time spent, broken down by age. The question asks which statement the data support.",
+   "details": [
+    "Check each statement against its own table: more accounts does not mean more time, since Windows Live has more profiles than MySpace but users spend longer on MySpace.",
+    "The age graph slopes one way: the younger the users, the more time they spend on social networking on average.",
+    "Only the age statement survives contact with the data."
+   ]
+  },
+  "Income/Expense Data of a Single Household": {
+   "what": "A multi-year series for one household: income, expenses and profit over time, with a note that profit can be negative. The question asks which statement about the series is correct.",
+   "details": [
+    "Judge each statement against the whole series, not one segment: incomes were flat between the years 91-92, so the no-stable-period statement fails.",
+    "Sharper income declines exist than the 96-98 one (93-94 and 95-96), so that statement fails too.",
+    "Adding the periods up, the household spent longer in positive profit than in negative profit, which is the correct statement."
+   ]
+  },
+  "University of Chicago admissions 2013": {
+   "what": "An admissions table for the University of Chicago in 2013: student numbers by field of study, with the percentage of US students in each field. The question asks how many US students study engineering.",
+   "details": [
+    "Apply the field's percentage to the field's total: engineering has 650 students, 88 percent of them from the US.",
+    "650 x 0.88 = 572 US engineering students.",
+    "The other fields' rows are decoration; only the engineering row and its percentage are needed."
+   ]
+  }
+ },
+ "ff-itg-c.json": {
+  "Laboratory mice inventory list": {
+   "what": "The same mouse inventory grid as the earlier sets (mouse types as rows, laboratories as columns), with different labs in play: Cardiology, Nephrology, Neuroscience and Pharmacology.",
+   "details": [
+    "Heterozygous mice for two labs means both heterozygous rows (dominant and recessive) across both lab columns: 9 + 16 + 7 + 11 = 43.",
+    "The transfer question adds one cell to a whole column: Neuroscience's knockout mice (5) plus everything in Pharmacology (10 + 10 + 3 + 3) gives 31.",
+    "Read the row and column names twice; heterozygous dominant and heterozygous recessive are separate rows and both count."
+   ]
+  },
+  "Job Prospects for University Graduates": {
+   "what": "A table of graduate outcomes by university type and year: numbers employed and unemployed. The question asks what percentage of private university graduates were unemployed in 2000.",
+   "details": [
+    "Build the total first: private graduates in 2000 = 125 unemployed + 1,350 employed = 1,475.",
+    "Percentage unemployed = 125 / 1,475 x 100 = 8.47 percent.",
+    "The trap is dividing by the wrong whole: the percentage is of private graduates in 2000 only, not of all graduates."
+   ]
+  },
+  "Cellular packs codes": {
+   "what": "The same member-tier by pack-type code grid as the earlier cellular sets. These questions ask for a silver member's calls code and for the two tiers whose multimedia codes look most alike.",
+   "details": [
+    "Silver plus calls pack crosses at code 10.",
+    "Most similar codes means the same digits in a different order: silver and platinum multimedia codes match digit for digit, just rearranged.",
+    "Compare within the one named row; codes from other pack rows are irrelevant."
+   ]
+  },
+  "Poliphilia vacation days": {
+   "what": "A table of annual vacation days for the seven fictional states of Poliphilia, given as ranges by month. Imogen wants the state that is sure to have the most vacation days.",
+   "details": [
+    "The word sure changes everything: compare the guaranteed minimum of each state, not the top of its range.",
+    "States whose vacation months are few (Too, For and Ceven) drop out on sight.",
+    "Wan has the highest certain minimum, so it wins even though other states might reach higher totals."
+   ]
+  },
+  "World Production of Wool, 2009": {
+   "what": "A top-10 table of world wool production by country in metric tons, with a global total of about 2,004,270 tons. Australia, New Zealand and the UK together account for 50 percent of world production, and the question asks how much of their share is missing from the table.",
+   "details": [
+    "This is a rough-calculation question: round the global total to 2,000,000, so the three countries produce about 1,000,000 tons between them.",
+    "Subtract the amounts the table already lists for Australia, New Zealand and the UK from that million.",
+    "The missing amount is roughly 400,000 metric tons; chasing exact figures wastes time the question does not reward."
+   ]
+  },
+  "Sales Bonus Program": {
+   "what": "The same sportswear pay table as the earlier set: 80 dollars base per workday plus a per-pair bonus by brand, here with Comverse at 12 dollars, Hike at 7 and A-six at 20 dollars a pair.",
+   "details": [
+    "To skip a workday the bonus alone must cover the 80 dollar base: 80 / 12 = 6.67, so Danny needs 7 pairs of Comverse, rounding up because part pairs cannot be sold.",
+    "A tripled bonus multiplies before the pairs do: 6 pairs of Hike at a tripled 7 dollars plus base pay = 6 x 7 x 3 + 80 = 206 dollars.",
+    "Equivalence questions match total bonus: 8 A-six and 5 Hike earn 195 dollars, the same as 15 Adidos and 9 Scratchers."
+   ]
+  },
+  "Unemployment rate in the UK": {
+   "what": "A line graph of the UK unemployment rate over time. The question asks which period saw the highest rise.",
+   "details": [
+    "Highest rise means the steepest upward slope on the line.",
+    "The sharpest climb is the earliest period shown, 2009-2010.",
+    "Do not pick the highest point on the graph; a peak is a level, not a rise."
+   ]
+  },
+  "Last Minute Gifts — Souvenirs and Conversion Rates": {
+   "what": "A souvenir price list in pounds plus a currency conversion rate (1 Canadian dollar = 0.650 pounds). Martin has 100 Canadian dollars, wants the least cheap Canadian gift, and still needs a 51 pound train ticket.",
+   "details": [
+    "Convert first: 100 CAD x 0.650 = 65 pounds.",
+    "Least cheap means the most expensive gift: the Canadian hat at 14.40 pounds leaves 65 - 14.40 = 50.60 pounds.",
+    "50.60 is less than the 51 pound ticket, so the correct answer is that he has not got enough money; buying the maple syrup instead of the hat is the planted trap."
+   ]
+  },
+  "Medical CRM Codes": {
+   "what": "The medical code key and patient log again, in a single counting question: the referral-to-specialist code is 4000, found in the seventh and eighth columns of the key.",
+   "details": [
+    "Scan the whole log for code 4000 rather than reading entries one by one.",
+    "It appears twice, so the patient was referred to a specialist 2 times."
+   ]
+  },
+  "Unemployment in 2006 in the US and Australia": {
+   "what": "A table of unemployed people in 2006 by field of work, for the United States and Australia. The question is a single-cell lookup: unemployed Australians in healthcare.",
+   "details": [
+    "Find the Australia figures and the healthcare row: the cell holds 54,000.",
+    "The US figures sit alongside as the distractor; the question names the country and the field, so only one cell counts."
+   ]
+  },
+  "Inland Car-Rentals 2012": {
+   "what": "A car rental table: car class (A highest), daily tariff, gear type and minimum driver age. Jerald has 200 dollars for a 3-day trip, drives automatic only, and wants to share driving with his 22-year-old girlfriend Shannon.",
+   "details": [
+    "Budget per day first: 200 / 3 = about 66.67 dollars a day; every car above that tariff is out.",
+    "Then apply the other filters: manual cars are out (automatic only), and cars whose age limit shuts Shannon out are out.",
+    "Two cars survive the filters, and the higher class wins: the Class C car (Fleet)."
+   ]
+  },
+  "Rate of Occupational Growth in the UK": {
+   "what": "A graph of occupational growth rates in the UK between 1995 and 2012: each occupation's percentage growth over the period. The question asks what can be induced from it.",
+   "details": [
+    "The percentages are relative growth, never headcounts: the graph cannot say there are more psychologists than scientists, only that one group grew faster.",
+    "Every occupation shown grew: engineers, for example, are up 85 percent, meaning 185 percent of the former number.",
+    "The supported conclusion is the pattern: occupations that involve working directly with people are growing faster than the others."
+   ]
+  },
+  "Nutritional value of yogurt products": {
+   "what": "A chart of five yogurt brands (Tempo, Cisco, Salty, Blanco, Magic) giving protein in grams and total calories for each. The question asks which yogurt gets the highest share of its calories from protein.",
+   "details": [
+    "Compare protein divided by calories for each brand: Tempo 7/207, Cisco 8/242, Salty 4.5/189, Blanco 6/220, Magic 7/190.",
+    "Magic's ratio (about 0.037) is the highest, ahead of Tempo (0.034).",
+    "Estimation is enough: the brand with high protein and low calories stands out without long division."
+   ]
+  },
+  "Yearly Review of the Prices of a Basket of Goods": {
+   "what": "A price table for a basket of everyday goods, priced in January 2012 and again in January 2013. The question asks which product did not change price.",
+   "details": [
+    "Scan each row for an identical pair of prices.",
+    "Only eggs match: 2.50 dollars in both January 2012 and January 2013.",
+    "Near misses are the trap; the two figures must be exactly equal."
+   ]
+  },
+  "Library CRM system": {
+   "what": "The library code table again (Reader's information and Transactions columns), in a single question about helping a reader find study guides for the CPA exam.",
+   "details": [
+    "Helping a reader is logged as a librarian consultation, a Transaction.",
+    "The consultation code is 8F, and the librarian enters it before she can help Jeremy."
+   ]
+  },
+  "Office Supplies": {
+   "what": "An office inventory table: current stock and projected use for the next quarter, by supply and department. Pack sizes are given: pencils come in packs of 12, pens in packs of 3, paper in packs of 5 reams. The task is to order enough for the quarter and nothing more.",
+   "details": [
+    "Order amount = projected amount minus current amount, worked out department by department.",
+    "A department holding more than it will use needs nothing: management already has 4 more pencils than its projection.",
+    "With surpluses like that, the keyed answer is that no pencils are needed at all; convert units to whole packs only after the unit maths is done."
+   ]
+  },
+  "Movie Tickets": {
+   "what": "A cinema price table: adult and child tickets at peak and off-peak times, plus a family ticket at 32 dollars meant for 2 adults and their children. The question asks how many children make the family ticket the cheapest option at peak hours.",
+   "details": [
+    "Build the smallest family first: at peak prices, 2 adults and 1 child cost 13 + 13 + 6.75 = 32.75 dollars in single tickets.",
+    "32.75 already beats the 32 dollar family ticket, so the family ticket wins with just 1 child.",
+    "Start from the smallest case and stop as soon as the comparison is decided."
+   ]
+  },
+  "Conference Room Bookings": {
+   "what": "A bookings table: how many participants booked the conference room in each time slot across the week. The questions ask for the least crowded slot and compare two days' totals.",
+   "details": [
+    "Least crowded is the smallest single cell: Thursday 10:00-12:00 with 50 participants.",
+    "Day totals can tie: Wednesday sums to 525 and Thursday also sums to 525, so the claim that Wednesday had more participants is false.",
+    "Add the whole day before judging a more-on-one-day statement."
+   ]
+  },
+  "Tobacco Market Statistics 2000-2010": {
+   "what": "A table of smoking prevalence by age group across the years shown (the data runs back to 1994). The question asks which age group cut its smoking prevalence the most.",
+   "details": [
+    "Compare each group's earliest figure with its latest: 16-19 fell 27 to 19 percent, 25-34 fell 32 to 26 percent.",
+    "The 20 to 24 group fell from 39 to 27 percent, a 12-point drop, the greatest decrease.",
+    "Judge the size of the fall, not the level: the group that smokes most is not the group that changed most."
+   ]
+  },
+  "Natural Resources Market Statistics": {
+   "what": "A table comparing US and Asian market values for natural resource products. The question asks which product has the lowest ratio of US market value to Asian market value.",
+   "details": [
+    "The US value is higher than the Asian value for every product, so every ratio is above 1.",
+    "The lowest ratio belongs to the pair of values closest together: copper.",
+    "Compare the gap relative to size, not the absolute gap."
+   ]
+  },
+  "Annual Income distribution by Business": {
+   "what": "A chart of total annual income by business type, in millions of dollars (cinemas, coffee shops and others). The statement to judge claims there are more cinemas than coffee shops.",
+   "details": [
+    "The chart shows income totals only; it says nothing about how many businesses of each type exist.",
+    "A bigger income can come from fewer, larger businesses, so the count claim cannot be settled: not possible to say."
+   ]
+  },
+  "Table Sales Report": {
+   "what": "A monthly sales report where percentages show tables as a share of all items sold that month. In both month 2 and month 3 tables were 20 percent of items sold, but 20 percent meant 100 tables in month 2 and 50 tables in month 3.",
+   "details": [
+    "A percentage is a share of a whole, and the wholes differ: month 2 sold 100 / 0.2 = 500 items in total, month 3 sold 50 / 0.2 = 250.",
+    "So the statement that month 2 sold more items overall is true, even though the percentages are identical.",
+    "Whenever two percentages are compared, ask what each one is a percentage of."
+   ]
+  },
+  "Meeting Schedule": {
+   "what": "A meeting schedule grid: meetings by day with the number of people at each, and a note that every person goes to only one meeting a day. The statement to judge claims more people attended meetings on Monday than on Tuesday.",
+   "details": [
+    "Add each day's meetings: Monday totals 4 + 5 + 2 = 11 people, Tuesday totals 3 + 2 + 9 = 14.",
+    "More people attended on Tuesday, so the statement is false.",
+    "The one-meeting-per-person note means the meeting counts add up to people counts with no double counting."
+   ]
+  },
+  "Rate of Occupational Growth in the US": {
+   "what": "The US version of the occupational growth graph, 1995 to 2012: percentage growth by occupation. Both questions test whether growth rates can be turned into headcounts.",
+   "details": [
+    "Psychologists grew faster than programmers, but with no starting numbers the graph cannot say who had more people in 2012: not possible to say.",
+    "Growth of 100 percent means the number doubled, so the claim that scientists did not change is false; scientists grew by 100 percent.",
+    "A growth percentage always needs its base before it becomes a count."
+   ]
+  },
+  "Monthly family expenses": {
+   "what": "The same family expenses graph as the earlier set: monthly spending by category for poor, middle class and rich families. The statement to judge says rich families spend more than twice as much on food as poor and middle class families combined.",
+   "details": [
+    "Food figures: rich families spend 5,500 a month; poor spend 1,000 and middle class 1,500, which combine to 2,500.",
+    "Twice 2,500 is 5,000, and 5,500 is more than that, so the statement is true.",
+    "Combined means add the two groups before doubling, not compare against each one separately."
+   ]
+  },
+  "Lifetime risk of type 2 diabetes by BMI and gender": {
+   "what": "A chart of lifetime risk of type 2 diabetes by BMI band and by gender. The statement to judge claims the probability for women with a BMI of 16 is zero.",
+   "details": [
+    "The chart's lowest BMI band is 17 to 18.5, where women's risk is 0.05; BMI 16 is below the data entirely.",
+    "A lower BMI might mean a lower risk, but the chart gives no distribution inside or below its bands, so the claim is not possible to say.",
+    "Answers cannot be extended past the edge of the table, however sensible the guess feels."
+   ],
+   "science": "BMI, body mass index, sorts weight relative to height (weight divided by height squared) into bands from underweight to obese. Across the bands the chart does show, lifetime diabetes risk climbs steeply with BMI for both sexes, which is why the bands stop being informative once you step outside the measured range."
+  },
+  "Unemployment rate in 2012": {
+   "what": "A graph of unemployment rate in 2012 by education level: 12 percent for people with only a high school diploma, 5 percent for bachelor's degrees and 4 percent for master's degrees. The statement says the high school group is 4/3 times the university group.",
+   "details": [
+    "Both degree types count as university diplomas, so the university rate is 4 + 5 = 9 percent.",
+    "All the percentages come from the same population, so they can be compared directly: 12 / 9 = 4/3, and the statement is true.",
+    "No headcounts are needed when every percentage shares the same whole."
+   ]
+  },
+  "Distribution of Advertising Budget per Product": {
+   "what": "A budget share chart for the Master Ad agency: a total budget of 2.1 million dollars split by product category, with restaurants taking 35 percent. The statement claims each of the 5 advertised restaurants received 147,000 dollars.",
+   "details": [
+    "The restaurant category total is 35 percent of 2.1 million = 735,000 dollars, and 735,000 / 5 = 147,000.",
+    "But the chart never says the money was split equally between the 5 restaurants, so the per-restaurant claim is not possible to say.",
+    "A correct average is not evidence of an equal split."
+   ]
+  },
+  "Unemployment rate in the US": {
+   "what": "A line graph of the US unemployment rate by year, with percentages (2 to 9 percent) on the y-axis and years on the x-axis. The questions test what a rate can and cannot prove.",
+   "details": [
+    "The 2012 rate is higher than the 2009 rate, but without the size of the workforce in each year the graph cannot prove there were more unemployed people in 2012: not possible to say.",
+    "The y-axis values are the unemployment rate itself, as the graph's title states.",
+    "Percentages are not headcounts; a rate can rise while the count falls if the workforce shrinks."
+   ]
+  },
+  "Departmental contribution to company profits": {
+   "what": "A table of department profits for 2012 and 2013 in millions of dollars: Sales, Consultancy, Foreign investments, Marketing (negative both years) and Operations. The questions compare the two years.",
+   "details": [
+    "Year totals: 2012 sums to 160 million and 2013 to 150 million, so the claim that 2013 was higher is false.",
+    "No change is not no contribution: Operations added 32 million in both years, including 2013.",
+    "Negative entries count too: Marketing lost 10 million in 2012 and 5 million in 2013, and both belong in the totals."
+   ]
+  },
+  "Daily Calorie Intake by Food Groups": {
+   "what": "A chart of daily calorie intake by food group, as percentages of a 2,000 calorie diet. Fruits and vegetables appear as one combined slice at 34 percent. The statement claims fruits alone account for 17 percent.",
+   "details": [
+    "The chart never splits the combined fruits-and-vegetables slice, so the fruit share inside the 34 percent is unknown.",
+    "Half of 34 would be 17, but nothing says the split is even: not possible to say."
+   ]
+  },
+  "Average Mental Performance Differences between Age Groups": {
+   "what": "A chart of average mental performance scores (range 50 to 150) by age group and sex, covering speed and accuracy tests. The questions ask whether men outscore women overall, and whether women are more accurate than fast.",
+   "details": [
+    "Group averages cannot be merged without the group sizes: if more women than men took part, the combined average leans towards the women's scores. With no distribution given, men versus women overall is not possible to say.",
+    "Within both age groups, women score higher on accuracy than on speed, so the second statement is true.",
+    "Compare like with like: inside one group the averages are safe; across groups they need weights."
+   ]
+  },
+  "Paris-Barcelona Daily Trains": {
+   "what": "The Paris to Barcelona timetable again (departures with total seats and vacant seats), in a true-or-false question: is the percentage of vacant seats the same on the 12 pm and 5 pm trains?",
+   "details": [
+    "Convert both to percentages of their own totals: 12 pm has 75 vacant of 250 = 30 percent; 5 pm has 60 vacant of 200 = 30 percent.",
+    "The percentages match even though the 12 pm train has more empty seats, so the statement is true.",
+    "Vacant counts alone never settle a percentage question."
+   ]
+  },
+  "\"Most preferred food\" Survey": {
+   "what": "The food preference percentage table again, in a not-possible-to-say question: the statement claims the most common food men eat is steak.",
+   "details": [
+    "The table measures preference, what people say they like, not behaviour, how often they actually eat something.",
+    "Men may prefer steak and still eat it rarely, so the statement cannot be settled from this data: not possible to say.",
+    "Check what the data actually measures before checking the numbers."
+   ]
+  }
+ },
+ "ff-mechanical-a.json": {
+  "Drill 1": {
+   "what": "A mixed set of picture comparisons in mechanical reasoning. Two setups are shown side by side and you judge which one turns faster, needs more force, presses harder, or tips easier — most items are settled by one named principle, not by measuring the drawing.",
+   "details": [
+    "Belted or meshed wheels: the smaller wheel turns faster, because it must turn more times to cover the same distance.",
+    "A fixed pulley gives no force advantage — it only changes the direction of the pull. A movable pulley shares the load between rope sections and cuts the force needed.",
+    "Meshed cogwheels reverse direction at every contact, so wheels two apart turn the same way.",
+    "A load carried higher raises the center of gravity and makes a cart more likely to flip in a turn.",
+    "On a balance lever, the farther out the small weight sits, the heavier the load it can balance."
+   ],
+   "science": "Three principles do most of the work. Torque: a force applied farther from the pivot produces more turning effect, which is why pole position and balance-arm length decide several items. Rotation: every point on a wheel shares the same angular velocity, but points farther from the center have greater linear velocity because they travel a longer path per turn. Reflection and motion: a bouncing ball leaves a surface at the same angle it arrived, and a dropped object keeps its forward motion while gravity pulls it down, bending its path into a curve."
+  },
+  "Drill 2": {
+   "what": "A drill in working the numbers: balancing levers with the torque equation, counting pulley rope sections to find the force needed, springs in series and parallel, gear and belt trains — plus one four-question set on the area, waste, and cost of parts stamped from a steel coil.",
+   "details": [
+    "Balance rule: mass × distance on one side equals mass × distance on the other (M₁L₁ = M₂L₂). A 5 kg mass at 12 cm plus 6 kg at 15 cm is balanced by 7.5 kg at 20 cm.",
+    "Each movable pulley doubles the force you apply: four movable pulleys lift an 800 N load with about 50 N. A fixed pulley only redirects the rope and is not counted.",
+    "The trade-off is distance: with two rope sections supporting the load, pulling the rope 6 cm raises the mass only 3 cm.",
+    "Springs in parallel split the force between them; springs in series each feel the full force, so four in series compress four times as far in total.",
+    "The coil set chains its answers: component area first, then how many fit a 40 m coil (64), then waste (about 47%), then cost per part."
+   ],
+   "economics": "The steel-coil questions are a costing exercise. One 40 m coil costs $400 and yields 64 components; about 47% of the steel is scrap. If the scrap is sold back at 50% of its cost, the recovered value offsets the coil price, bringing the real cost of each finished component to about $4.80. The lesson the questions test: a part's true cost is the material actually consumed minus what the waste still fetches.",
+   "science": "Torque is the quantity that balances a lever: torque = weight × distance from the fulcrum, and the lever balances when the torques on both sides are equal — gravity cancels out of the equation, so plain masses can be compared. Pulley systems trade force for distance: the rope tension is the same everywhere in one rope, so each supporting section carries an equal share of the load, but the free end must be pulled through that many times the distance the load moves. Energy is conserved; the machine only redistributes it."
+  },
+  "Drill 3": {
+   "what": "A comparison drill built on density, surface area, and support forces: which liquid is heavier, which hollow shape weighs more, which chain or board carries the load — with a few belt-direction and circuit items mixed in.",
+   "details": [
+    "A boat floats higher in the denser liquid: the heavier liquid pushes up more strongly (oil floats on water because it is less dense).",
+    "For hollow shapes of the same material, weight follows surface area — count one face and multiply by the number of faces.",
+    "The container with the smaller surface area for the same volume keeps ice cream cold longer, because less area lets heat in.",
+    "More fan blades mean more air resistance, so the fan with more blades needs the stronger engine.",
+    "A projectile's total velocity is greatest early in flight: the horizontal part stays constant while the vertical part shrinks to zero at the top of the arc."
+   ],
+   "science": "Buoyancy and density sit behind the floating items: a liquid's density is its mass packed into a volume, and a denser liquid exerts a stronger upward push, so the same boat rides higher in it. The shape items run on surface area: for a hollow object the material is all in its skin, so weight is proportional to skin area, and heat flow also scales with the area exposed. The support items reuse the lever rule — carrying a hammer with its head closer to the shoulder (the fulcrum) shortens the load arm and shrinks the torque the hand must fight."
+  },
+  "Drill 4": {
+   "what": "A short drill on stability and holding things up: which stool stands firmest on uneven ground, which cable or chain can support a pole or sign alone, which way linked wheels actually move, and which dam shape is stronger.",
+   "details": [
+    "The stool with the fewest legs is steadiest on uneven ground — three contact points always sit flat, while extra legs each need adjusting.",
+    "Only the component of a cable's tension perpendicular to the pole does the supporting; a cable that wastes less pull along the pole holds it best.",
+    "An angled chain must pull harder than a vertical one to supply the same upward force.",
+    "Linked wheels can jam or rock instead of rotating: when a connecting strip links wheels of different sizes, the bigger wheel may just swing back and forth.",
+    "The concave (arch) dam is stronger: water pressure pushes into the arch and compresses it against its foundations."
+   ],
+   "science": "Two ideas decide most items. First, force components: a pull at an angle splits into a part along the object and a part across it, and only the across part holds a pole up or lifts a load — the shallower the angle, the more total tension is needed for the same useful part. Second, stability and structure: three points define a plane, so a three-legged stool never rocks on rough ground, and an arch converts water pressure into compression along its curve, which masonry and concrete resist far better than bending."
+  }
+ },
+ "ff-mechanical-b.json": {
+  "Cogwheels Drill": {
+   "what": "Sixteen questions on cogwheel (gear) trains: which way each wheel turns, which turns faster, and by how much — including wheels on a shared axle, chain drives, a rack and pinion, and a worm gear.",
+   "details": [
+    "Direction flips at every mesh: count the contacts between the driver and the wheel asked about — an even count means it turns the same way as the driver, an odd count the opposite way.",
+    "Wheels fixed on the same axle always turn together, in the same direction and at the same speed.",
+    "Speed follows teeth: fewer teeth, faster turning. A 12-tooth wheel driven by a 16-tooth wheel at 24 rpm turns at 32 rpm.",
+    "A chain or belt drive does not change the tooth rule — one tooth of the driver moves the chain one step, which moves the driven wheel one tooth.",
+    "A single-start worm advances the worm wheel by only one tooth per full turn, so the wheel turns far more slowly than the worm."
+   ],
+   "science": "The gear ratio ties the two wheels together: the ratio of their speeds is the inverse of the ratio of their teeth, w₁/w₂ = N₂/N₁. Meshed teeth cannot slip, so both wheels pass the same number of teeth per second at the contact point; a wheel with fewer teeth must complete more revolutions to pass that count, and so spins faster. The same tooth-count trade also sets bicycle gears: a smaller driver cogwheel makes pedaling easier uphill but turns the rear wheel fewer times per pedal turn, while a bigger driver gives more speed on the flat."
+  },
+  "Pressure Drill": {
+   "what": "Fifteen questions on pressure in solids, liquids, and gases: pressure as force over area, hydrostatic pressure in water, and gas pressure in balloons and oxygen canisters.",
+   "details": [
+    "Pressure = force ÷ area (P = F/A). Two 10 kg weights press differently because their contact areas differ — the smaller footprint presses harder.",
+    "Weight can come from density: mass = volume × density, so two blocks of equal weight can still press unequally if their footprints differ.",
+    "Hydrostatic pressure grows with depth — the lower an exit pipe sits on a tank, the faster the water jets out.",
+    "Gas in a sealed canister: heating raises the pressure, connecting an identical empty canister (double the volume) lowers it, adding gas raises it.",
+    "One item in this drill is a cogwheel-and-belt question carried over from the Cogwheels set — the tooth-count rules apply to it."
+   ],
+   "science": "The ideal gas law, PV = nRT, runs the gas items: pressure times volume equals the amount of gas times a constant times temperature. Hold temperature steady and pressure moves inversely with volume — a rising balloon expands because the air pressure around it falls, and gas spreading into a second canister drops in pressure. Heat the gas in a fixed canister and its particles move faster and strike the walls more often, so pressure climbs. In liquids the same idea appears as hydrostatic pressure: the weight of the fluid column above a point sets the pressure there, which is why pressure increases linearly with depth."
+  },
+  "Basic Concepts": {
+   "what": "A mixed recall set: electrical units and components, conductors and insulators, levers, springs, gas pressure in a piston, drawing scale, and a few tool facts — each question tests one named fact or rule.",
+   "details": [
+    "Units: resistance in ohms (Ω), electric potential in volts (V), power in watts (W), current in amperes (A), charge in coulombs (C).",
+    "A diode lets current flow in one direction only, like a check valve; a switch breaks a circuit or diverts current from one conductor to another.",
+    "Conventional current flows from the positive terminal to the negative; in metal wires the electrons actually move the opposite way.",
+    "Mineral water is the poor insulator in the list: the dissolved ions carry the current, while pure water, plastic, glass, and air insulate well.",
+    "Scale is a ratio of drawing to reality: 3:1 means 3 cm on paper is 1 cm on the part; at 1:50, a 5 cm storeroom on the sketch is 2.5 m in the apartment."
+   ],
+   "science": "Two principles recur. Gas pressure: with the amount of gas fixed, pressure is inversely proportional to volume — squeeze the gas into a third of the space and its pressure triples; a vacuum space has no pressure at all because nothing presses on the walls. Springs: identical springs in parallel share the applied force, so the set is harder to stretch than one spring; in series each spring feels the full force, so the set stretches more in total but no more easily per spring. The lever item is the torque rule again: moving the effort farther from the fulcrum makes lifting easier."
+  }
+ },
+ "ff-electrical.json": {
+  "Units and instruments": {
+   "what": "The basic vocabulary of electricity: what each quantity is, the unit it is measured in, and the instrument that measures it.",
+   "details": [
+    "Electric current is charge flowing per unit time.",
+    "Resistance is measured in ohms (Ω), voltage in volts (V), charge in coulombs (C), power in watts (W), capacitance in farads (F), and magnetic field strength in teslas (T).",
+    "Voltage is the difference in electric potential between two points.",
+    "Instruments: a coulometer measures charge, a voltmeter voltage, an ammeter current, and an ohmmeter resistance.",
+    "An electron is not a unit — it is the negatively charged particle whose movement creates current."
+   ],
+   "science": "The quantities chain together: charge (coulombs) moving per second is current (amperes); the potential difference (volts) is the push that drives it; resistance (ohms) is what opposes it. Power in watts is the rate at which electrical energy is transferred, and capacitance in farads measures how much charge a component can store for a given voltage. Keeping each quantity tied to its unit is what makes the calculation questions elsewhere in this exam mechanical."
+  },
+  "Series and parallel — concepts": {
+   "what": "What happens to total resistance and total current when a resistor is added to a circuit — in series versus in parallel.",
+   "details": [
+    "Adding a resistor in series increases total resistance: resistances simply add (Rₜ = R₁ + R₂ + …).",
+    "Adding a resistor in parallel decreases total resistance: the reciprocals add (1/Rₜ = 1/R₁ + 1/R₂ + …), so the total is less than any single branch.",
+    "In a parallel circuit, adding a bulb on a separate branch lowers total resistance and so raises total current.",
+    "Raising one branch resistor's own resistance lowers the current through that branch."
+   ],
+   "science": "Ohm's law, I = V/R, is the engine: total current rises when total resistance falls. A series path is a single road — every added resistor lengthens it. Parallel branches are extra roads side by side: each new branch gives the current another route, so the combined opposition drops even though each branch still resists. Inside one branch the same law applies locally — that branch's current is the shared voltage divided by its own resistance."
+  },
+  "Circuit block 1 — five resistors, 300 V": {
+   "what": "One mixed circuit worked six ways: resistors 1 and 2 in series (25 Ω and 75 Ω), resistors 3, 4, and 5 in parallel (300 Ω, 75 Ω, 300 Ω), the two blocks in series with each other, on a 300 V supply.",
+   "details": [
+    "Work block by block: the series pair adds to 100 Ω; the parallel trio works out to 50 Ω; total resistance is 150 Ω.",
+    "Total current is 300 V ÷ 150 Ω = 2 A, and that same 2 A flows through the series pair and into the parallel block.",
+    "Voltage splits in series: the drop across resistors 1 and 2 together is 200 V, leaving 100 V across the parallel block.",
+    "Current splits in parallel: resistor 3 carries 1/3 A of the 2 A entering the block.",
+    "Removing resistors 3 and 4 leaves three resistors in series — 25 + 75 + 300 = 400 Ω."
+   ],
+   "science": "The block method is the whole skill: reduce each series group by adding, each parallel group by the reciprocal rule, then treat each reduced block as one resistor. Two conservation facts keep the arithmetic honest — in series the current is everywhere the same and the voltage drops add up to the supply; in parallel the voltage is everywhere the same and the branch currents add up to the total. Ohm's law (V = IR) converts between the three quantities at each step."
+  },
+  "Circuit block 2 — three parallel resistors, 100 V": {
+   "what": "Three resistors in parallel — 20 Ω, 50 Ω, and 25 Ω — across a 100 V supply. The questions ask for the branch currents and their ratio.",
+   "details": [
+    "Every branch in parallel has the full 100 V across it — voltage does not split in parallel.",
+    "Branch currents come straight from Ohm's law: 100/20 = 5 A, 100/50 = 2 A, 100/25 = 4 A.",
+    "The branch current ratio is 5:2:4 — the smallest resistor carries the largest current.",
+    "The three branch currents add up to the total current drawn from the supply."
+   ],
+   "science": "Parallel connection means each resistor is connected directly across the same two points, so each feels the full supply voltage. With V fixed, I = V/R makes each branch current inversely proportional to its resistance: halve the resistance and that branch draws twice the current. This is why household circuits are wired in parallel — every appliance gets full voltage and draws only the current its own resistance sets."
+  },
+  "Circuit block 3 — three series resistors, 360 V": {
+   "what": "Three resistors in series — 20 Ω, 40 Ω, and 30 Ω — on a 360 V supply. The questions work the total resistance, the shared current, individual voltage drops, and what changes when a resistor is removed or added.",
+   "details": [
+    "Series resistances add: 20 + 40 + 30 = 90 Ω, so the current is 360 ÷ 90 = 4 A.",
+    "The current is the same 4 A through every resistor — there is only one path.",
+    "Voltage splits in proportion to resistance: the drop across the 30 Ω resistor is 4 × 30 = 120 V.",
+    "Removing the 30 Ω resistor drops the total to 60 Ω and the current rises to 6 A.",
+    "Adding another 30 Ω in series raises the total to 120 Ω and the current falls to 3 A everywhere, including through R₂."
+   ],
+   "science": "A series circuit is a single loop, so charge cannot pile up anywhere — the same current passes every point, and the supply voltage is spent piece by piece across the resistors, each drop equal to I × R for that resistor. Anything that changes the total resistance changes the one shared current for the whole loop at once, which is why adding or removing a single resistor changes the current through all the others."
+  },
+  "Series and parallel — calculations": {
+   "what": "Formula practice without a diagram: total resistance of given series and parallel sets, which branch draws the most current, and what electric power depends on.",
+   "details": [
+    "Parallel total: 20 Ω, 5 Ω, and 2 Ω in parallel give 4/3 Ω — always less than the smallest branch.",
+    "Series total: 6 + 3 + 2 = 11 Ω — always more than the largest single resistor.",
+    "In series, the current is identical through every resistor, whatever their values.",
+    "In parallel, the branch with the least resistance draws the most current — a 10 Ω bulb branch beats 30 Ω and 50 Ω branches.",
+    "A parallel resistor added to a series circuit cannot be totaled unless the points it connects across are stated — that question's keyed answer is 'insufficient data'."
+   ],
+   "science": "Power ties the quantities together: P = V × I, and substituting Ohm's law gives P = I²R. So power depends on voltage and current, or equivalently on current and resistance. The traps in this set are conceptual, not arithmetical: current is what is shared in series, voltage is what is shared in parallel, and current always favors the path of least resistance when voltage is equal."
+  },
+  "Circuit block 4 — three parallel resistors, I = 5 A": {
+   "what": "Three resistors in parallel — 240 Ω, 40 Ω, and 80 Ω — where the given is the total current, 5 A. The questions run the calculation backward: total resistance first, then the supply voltage, then each branch current.",
+   "details": [
+    "Parallel total: 1/240 + 1/40 + 1/80 = 1/24, so total resistance is 24 Ω.",
+    "With the total current known, the supply voltage is V = I × R = 5 × 24 = 120 V.",
+    "Each branch then has 120 V across it: currents are 120/240 = 0.5 A, 120/40 = 3 A, 120/80 = 1.5 A.",
+    "Check: 0.5 + 3 + 1.5 = 5 A — branch currents always sum to the total."
+   ],
+   "science": "This block reverses the usual direction of Ohm's law: instead of starting from voltage, you start from the combined resistance and the total current to recover the voltage, V = IR. The parallel rules still govern — one shared voltage, currents that split in inverse proportion to resistance and sum back to the total. The sum check is Kirchhoff's current law in everyday form: charge is conserved at a junction, so what flows in must flow out."
+  },
+  "Components and current": {
+   "what": "What the parts of a circuit are and what current needs to flow: insulators and conductors, the direction current is said to flow, electrodes, the diode, and the switch.",
+   "details": [
+    "Good insulators: plastic, glass, and air. Pure water also insulates — it has no dissolved ions; mineral water conducts because its ions carry the charge.",
+    "Conventional current flows from the positive terminal to the negative, even though in metal wires the electrons move the other way.",
+    "A circuit needs a voltage source and a complete loop — resistance is not required for current to flow, but with no resistance the cell drains very fast.",
+    "An anode and a cathode are both electrodes: current flows out of a device through its cathode and in through its anode.",
+    "A diode passes current in one direction only; a switch breaks a circuit or diverts current from one conductor to another."
+   ],
+   "science": "Current is moving charge, and what carries it differs by material: electrons in metals, ions in liquids. That is why dissolved minerals turn insulating pure water into a conductor — the ions are mobile charge carriers. The positive-to-negative convention was fixed before electrons were understood, so diagrams keep it even though the actual electron flow in a wire runs from the negative terminal to the positive."
+  },
+  "Which bulb lights": {
+   "what": "Two diagram questions asking which circuit will actually light its bulb — a check of the two conditions for current to flow.",
+   "details": [
+    "Condition one: the circuit must contain a voltage source. Circuits without a battery are out at once.",
+    "Condition two: the loop must be closed — no gap anywhere between the source and the bulb.",
+    "Traps: both wires landed on the same side of the bulb, both wires on the same battery terminal (no potential difference), and a torn filament — each leaves the circuit open.",
+    "Only the option with a source and one unbroken loop lights."
+   ],
+   "science": "A bulb lights when charge circulates: the source maintains a potential difference across the loop, and current flows only while the loop is complete. Break the loop anywhere — a gap, a burnt filament, a wire on the wrong terminal — and the potential difference has no closed path to drive charge around, so current is zero everywhere in that loop, not just at the break."
+  },
+  "Brightness and power": {
+   "what": "How adding bulbs and resistors changes brightness: bulbs in parallel versus bulbs in series, and what a resistor does to the energy left for a fan.",
+   "details": [
+    "Adding a bulb in parallel leaves the existing bulb's brightness unchanged — each parallel bulb acts as if it were the only one on the source.",
+    "Bulbs in series are dimmest: the supply voltage is shared between them, so each gets only part of it.",
+    "A resistor in a fan's circuit converts part of the electrical energy to heat, leaving less to spin the fan — the fan without the resistor revolves faster.",
+    "Brightness follows power: a bulb glows according to the voltage across it and the current through it."
+   ],
+   "science": "Brightness is power made visible, P = V × I. In parallel, each bulb keeps the full supply voltage, so its power — and brightness — is unaffected by its neighbors; the source simply supplies more total current. In series, the same current passes through every bulb but the voltage is divided among them, so each bulb's power falls. A plain resistor in series wastes its share of the energy as heat, which is exactly the energy the fan or bulb then cannot use."
+  },
+  "Voltage, current and resistance calculations": {
+   "what": "Three worked calculations: choosing the battery arrangement that gives a 5 V radio its 5 V, and finding a bulb's current and resistance from its rating plate (10 V, 4 W).",
+   "details": [
+    "Batteries in the same direction add their voltages; opposed batteries subtract. Two opposed 5 V sources cancel to 0 V; two aiding 2.5 V sources give the radio its 5 V.",
+    "From the rating plate, current is I = P/V = 4 W ÷ 10 V = 0.4 A.",
+    "Resistance follows from Ohm's law: R = V/I = 10 ÷ 0.4 = 25 Ω.",
+    "The rating plate (volts and watts) is enough to recover both current and resistance — no circuit diagram needed."
+   ],
+   "science": "The two master formulas interlock: P = V × I links power, voltage, and current, and V = I × R links voltage, current, and resistance. Given any two of a device's ratings you can solve for the third, which is what the bulb questions do twice over. The battery question is the same bookkeeping applied to sources: voltages around a loop add with their signs, so arrangement matters as much as battery size."
+  },
+  "Protecting the bulb — required resistance": {
+   "what": "A bulb rated below the supply voltage must be shielded by a resistor. The questions ask where to tap a long resistor for the most protection, and how much resistance a 20 V supply needs so a 10 V bulb gets only its rated voltage at 4 A.",
+   "details": [
+    "The series resistor's job is to swallow the extra voltage: 20 V supply minus the bulb's 10 V leaves 10 V to drop across the resistor.",
+    "Required resistance: R = V/I = 10 V ÷ 4 A = 2.5 Ω.",
+    "Resistance grows with the length of resistive wire used — connecting at the far point (point A) uses the longest stretch and gives the bulb the least voltage.",
+    "The bulb's own resistance is treated as negligible here, so nearly all the drop must come from the added resistor."
+   ],
+   "science": "A resistor in series protects by voltage division: the supply voltage splits between the resistor and the bulb in proportion to their resistances, and the same current passes through both. To size the resistor, decide the voltage it must absorb, then apply Ohm's law with the circuit current. The length rule underneath is that a conductor's resistance is proportional to its length — a longer resistive path opposes current more."
+  },
+  "Current in the circuit": {
+   "what": "Where the current is greatest in a circuit with junctions and parallel paths — and where it is the same everywhere despite appearances.",
+   "details": [
+    "At a junction, current splits into the branches and reunites afterward, so the current before the split equals the current after it — points A and B read the same.",
+    "Between two parallel resistors, the branch with the lower resistance carries more current: the 1.5 Ω path beats the 2 Ω path.",
+    "Position before or after a resistor does not change the current in that branch — the branch current is set by its resistance and the shared voltage."
+   ],
+   "science": "Kirchhoff's current law governs junctions: charge cannot accumulate at a node, so the currents flowing in always sum to the currents flowing out. For parallel branches the voltage across them is one and the same, so setting the two Ohm's-law expressions equal (I₁R₁ = I₂R₂) shows the currents split in inverse proportion to the resistances — more current always takes the path of least resistance."
+  },
+  "Point charges": {
+   "what": "One question: three point charges in a diagram, and which way the charge q1 will move under the electric forces from the other two.",
+   "details": [
+    "Like charges repel, opposite charges attract: the positive q2 pushes q1 away; the negative q3 pulls q1 toward it.",
+    "Each force acts along the line joining the two charges.",
+    "The vertical components of the two forces cancel, leaving a net push to the right."
+   ],
+   "science": "Coulomb's law sets the size of each force: F = k·q₁q₂/r² — proportional to both charges and falling with the square of the distance between them. Forces are vectors, so the motion follows the sum: draw each force along its charge-to-charge line, cancel the parts that oppose each other, and the charge moves along whatever direction remains."
+  },
+  "Resistance and geometry": {
+   "what": "How a resistor's resistance changes when its shape changes: doubling its length, or doubling its radius.",
+   "details": [
+    "Doubling the length doubles the resistance — treat it as two resistors of length L in series: R becomes 2R.",
+    "Doubling the radius multiplies the cross-sectional area by four, and the resistance falls to a quarter: 20 Ω becomes 5 Ω.",
+    "The mental models help: longer = more resistors in series; fatter = more resistors in parallel."
+   ],
+   "science": "Resistance follows R = ρL/A: proportional to length, inversely proportional to cross-sectional area, with ρ the material's own resistivity. A longer conductor gives the charge more material to push through; a wider conductor gives it more parallel room — like water in a pipe, where a wider pipe resists the flow less. Both geometry questions are this one formula in disguise."
+  },
+  "Capacitors": {
+   "what": "One question: the equivalent capacitance of capacitors connected in parallel — 3 mF and 4 mF grouped, then combined with 5 mF — giving 12 mF.",
+   "details": [
+    "Capacitors in parallel simply add: C = C₁ + C₂ + …",
+    "Work the groups first (3 + 4 = 7 mF), then add the remaining capacitor (7 + 5 = 12 mF).",
+    "Note the contrast with resistors: parallel capacitors add directly, like resistors in series."
+   ],
+   "science": "A capacitor stores charge on plates at a given voltage. In parallel, every capacitor sits across the same voltage, so the total stored charge is just the sum of the individual charges — and since capacitance is charge per volt, the capacitances add. It is the mirror image of the resistor rules, which is why the formula looks like the series-resistor formula."
+  },
+  "Protecting the bulb — series resistor": {
+   "what": "One question: a bulb rated at V1 sits in a circuit supplied at the higher V2 — which action protects the bulb and keeps it lit? The keyed answer: connect a resistor in series with the bulb.",
+   "details": [
+    "The bulb can only stand V1; left alone it would sit under the full V2 and burn out.",
+    "A series resistor drops the difference, so the bulb sees only its rated voltage.",
+    "The resistor must be in series — in parallel it would not reduce the voltage across the bulb at all."
+   ],
+   "science": "Series components share the supply voltage between them, each taking a drop of I × R. Adding a resistor in series inserts an extra drop ahead of the bulb, and because the same current flows through both, choosing the resistor's value sets exactly how much voltage the bulb is left with. It is the same voltage-division principle the required-resistance calculations quantify."
+  },
+  "Currents and voltage": {
+   "what": "Two ratio questions on the same resistor set (R, 2R, 3R): the ratio of currents when they are in parallel, and the ratio of voltage drops when they are in series.",
+   "details": [
+    "In parallel the voltage is shared equally, so currents go as 1/R: V/R : V/2R : V/3R = 6:3:2.",
+    "In series the current is shared equally, so voltage drops go as R: RI : 2RI : 3RI = 1:2:3.",
+    "Same resistors, opposite ratios — the connection type decides which quantity is held equal."
+   ],
+   "science": "Ohm's law produces both ratios. Hold voltage constant (parallel) and current is inversely proportional to resistance; hold current constant (series) and voltage drop is directly proportional to resistance. The pair of questions is designed so that whichever quantity the connection holds fixed, the other one mirrors the resistance pattern — directly in series, inversely in parallel."
+  },
+  "Conductors and insulators": {
+   "what": "Which materials carry current and which block it: copper as the standard conductor, rubber, wood, plastic, and glass as insulators — tested with a copper thread and a rubber thread wired in parallel.",
+   "details": [
+    "Copper is one of the most commonly used conductors.",
+    "In the parallel-threads circuit, current flows through the copper thread only; the rubber thread carries none.",
+    "Pure water is not a conductor — it is the dissolved ions in ordinary water that conduct, not the water itself."
+   ],
+   "science": "Conductors hold charge carriers that are free to move — in metals, a sea of loosely held electrons. Insulators bind their charges in place, so even with a voltage across them essentially no current flows. Put a conductor and an insulator in parallel and the current takes the conducting path entirely: the insulator branch behaves like an open switch."
+  },
+  "Switches and bulbs": {
+   "what": "Predicting bulb behavior when switches open and close branches: adding a third bulb in parallel, and a two-branch circuit where the open switch sits in the branch that contains the power source.",
+   "details": [
+    "Adding a third bulb in parallel leaves bulb A's current unchanged — its voltage and resistance are untouched; only the total current grows.",
+    "With switch I open, no bulbs light: one branch is open, and the other closed branch forms a loop with no power source in it.",
+    "Trace each branch separately: a branch lights only if its loop is closed AND includes the source."
+   ],
+   "science": "A switch is a controllable break in a conductor. Current needs a closed loop that includes a voltage source; a loop without a source has no potential difference to drive charge, however complete its wiring. In parallel circuits each branch is its own loop sharing the source, which is why one branch can be switched off — or added — without disturbing the current in the others."
+  },
+  "Diodes and current direction": {
+   "what": "Three questions on one-way current: which circuit a diode lets conduct, which terminal is the anode and which the cathode, and a circuit whose batteries cancel out to zero volts.",
+   "details": [
+    "A diode conducts in the direction of its triangle symbol and blocks the reverse — only the circuit with the diode facing the conventional current flow conducts.",
+    "The cathode is the electrode current flows out of; the anode is where current flows in. In the keyed circuit, B is the anode and A the cathode.",
+    "Batteries around a loop add with sign: +5 V − 3 V − 2 V = 0 V, so no voltage drop and no current flows."
+   ],
+   "science": "A diode is a one-way valve for charge: near-zero resistance forward, very high resistance backward, so the loop conducts only when the source's polarity matches the diode's direction. The battery question is Kirchhoff's voltage law: the voltages around a closed loop sum to zero, and when the sources themselves cancel, nothing remains to push charge around the loop."
+  },
+  "Units and components": {
+   "what": "Three recall questions: the unit of electric power, the component that stores energy in an electric field, and the unit of electric charge.",
+   "details": [
+    "Power is measured in watts — a watt is one joule of energy per second.",
+    "A capacitor is the component that temporarily stores electrical energy in an electric field.",
+    "Charge is measured in coulombs."
+   ],
+   "science": "Power as energy per time is what connects the electrical quantities to work and heat: a watt rating says how fast a device converts electrical energy into light, motion, or warmth. The capacitor's storage is different in kind from a battery's — charge is held as an electric field between plates, ready to release quickly, rather than stored chemically."
+  },
+  "Resistance": {
+   "what": "Three questions on controlling resistance in a circuit: where to set a potentiometer's sliding contact for the strongest bulb, what a series addition does to a total, and what doubling a resistor's cross-section does to its value.",
+   "details": [
+    "A potentiometer is a resistor with a changeable value; sliding the contact changes how much of it sits in the circuit.",
+    "For the strongest bulb, minimize the series resistance in its circuit (contact at M) — less resistance means more current and more power in the bulb.",
+    "Adding a resistor in series to a parallel pair: the pair R‖R totals R/2, plus R in series gives 3R/2.",
+    "Doubling the cross-sectional area halves the resistance: R becomes 0.5R."
+   ],
+   "science": "The bulb's power is P = I²R, and the current is set by everything in series with it, I = V/(r + Rₓ) — so any extra resistance in the loop starves the bulb even though the bulb itself is unchanged. The geometry item is the same proportionality as the resistance-and-geometry topic: resistance is inversely proportional to cross-sectional area, pictured as two resistors in parallel sharing the flow."
+  },
+  "Ammeters": {
+   "what": "One question on identical ammeters sharing current: A1 reads 0.75 A in a parallel pair, and the main current then splits three ways through A3, A4, and A5 — A3 reads 0.5 A.",
+   "details": [
+    "Identical ammeters have identical resistance, so parallel ammeters under the same voltage drop carry equal currents: A2 also reads 0.75 A.",
+    "The main current is the sum: 0.75 + 0.75 = 1.5 A.",
+    "Split equally three ways, each of A3, A4, A5 carries 1.5 ÷ 3 = 0.5 A."
+   ],
+   "science": "An ammeter measures the current through itself, and is built with negligible resistance so it barely disturbs the circuit it measures. The question turns on the parallel rules: equal resistances under an equal voltage take equal currents (I = V/R), and Kirchhoff's current law makes the branch currents sum to the main current — the two facts together fix every reading in the circuit."
+  },
+  "Power and current": {
+   "what": "One calculation: a bulb rated 4 W with a resistance of 16 Ω — find the current when it runs at its optimal voltage. The answer is 0.5 A.",
+   "details": [
+    "Combine the two formulas: P = V × I and V = I × R.",
+    "Substituting gives P = I²R, so I = √(P/R) = √(4/16) = 0.5 A.",
+    "The bulb's optimal voltage follows as V = IR = 0.5 × 16 = 8 V."
+   ],
+   "science": "Power can be written three equivalent ways — P = VI = I²R = V²/R — and the skill is picking the form built from the two quantities you are given. Here power and resistance are known, so P = I²R isolates the current directly. The same trio of formulas runs every rating-plate question in this exam."
+  }
+ },
+ "ff-floor-plans.json": {
+  "Apartment Plan — From Memory": {
+   "details": [
+    "A closet off bedroom #2 can only be reached through bedroom #2's door, so blocking both bedroom doors cuts that closet off completely; windows do not count as a way in for these questions.",
+    "The living room and the laundry room are separated by only one door: the kitchen (or the hall by it) lies between them, but there is no door between the kitchen and the living room.",
+    "The bathroom directly below bedroom #2 has no bathtub; from bedroom #2 the route to the tub is out the door, right, through the next door, then left.",
+    "Route questions are answered as a turn sequence: after entering and passing through the kitchen, reaching the closet near bedroom #2 takes a right turn, a left turn, then a right after the door.",
+    "Small plan marks matter: the little grayed-out area sits in the bottom-left corner of the house, below the bathtub."
+   ],
+   "science": "This is the memory half of search orientation. On a real fire floor you often work in smoke with no view of the whole space, so you navigate from a mental map built beforehand — which rooms connect, which door leads where, and what is cut off if a hallway is blocked. Building that map from a plan during a size-up, and keeping your bearings by tracking turns and doors, is the same skill these questions drill: hold the layout, then reason about routes and dead ends from the picture in your head.",
+   "what": "You study a one-story apartment plan, the plan is taken away, and you answer from the mental picture you built: which rooms connect, which doors lead where, and what gets cut off when a route is blocked."
+  },
+  "Apartment Plan — Plan Shown": {
+   "details": [
+    "A closet that opens only off bedroom #2 is unreachable when both bedroom doors are blocked, even though other rooms stay open; check which rooms have a second way in before answering.",
+    "Two rooms can be one door apart without being next to each other on the page: the living room and laundry room have only one door between them because the kitchen between them has no door to the living room.",
+    "Do not assume fixtures: the bathroom below bedroom #2 has no tub, so the route to a bath goes out of bedroom #2, right, through a door, and left.",
+    "Read the plan's small marks as well as its rooms: the grayed-out patch is in the bottom-left corner, below the bathtub.",
+    "With the plan shown, errors come from rushing: trace the exact route with your eye, door by door, instead of answering from the general shape of the apartment."
+   ],
+   "science": "Plan-shown questions mirror the working half of orientation: a firefighter with a pre-plan or a building diagram still has to convert lines on paper into movement — which door, which turn, what is cut off if fire blocks a hallway. The discipline is the same one used when reading a plan under pressure: fix your entry point, orient the drawing to the building, and trace the route before you move, because a room that looks adjacent on paper may have no door into it at all.",
+   "what": "The same apartment plan stays in front of you while you answer. The questions test careful reading of the drawing: door positions, which rooms actually connect, and what a blocked door cuts off."
+  },
+  "Capitol Plan — From Memory": {
+   "details": [
+    "Room 212 is the governor's office.",
+    "The freight elevator sits northwest of the rotunda when the left side of the plan is east — these questions can flip the plan's orientation, so rebuild directions from the stated reference, not from habit.",
+    "The Court of Criminal Appeals is the farthest of the listed rooms from the freight elevator.",
+    "Leaving the blue room to exit the building, the door layout forces you through the governor's office to reach any staircase.",
+    "A left turn immediately after climbing the mini-grand staircase leads to the Supreme Court offices."
+   ],
+   "science": "Large public buildings are the hardest orientation problem in the set: many similar rooms, long routes, and landmarks — here the rotunda — doing the work that a hallway does in a house. The questions drill landmark-based navigation: fix one unmistakable feature, place everything else relative to it, and know which rooms are chokepoints a route must pass through, like the governor's office on the way to the stairs. The flipped-orientation question carries the real lesson: when a plan's stated directions differ from the page, trust the stated compass, not the drawing's left and right.",
+   "what": "You memorize the floor plan of a capitol building — rotunda, courtrooms, and numbered offices — and answer from memory: what a numbered room is, where features sit relative to landmarks, and which rooms a route forces you through."
+  },
+  "Capitol Plan — Plan Shown": {
+   "details": [
+    "Room 212 is the governor's office.",
+    "With the left side of the plan as east, the freight elevator is northwest of the rotunda; the Court of Criminal Appeals is the farthest listed room from the freight elevator.",
+    "Exiting from the blue room, the door layout forces the route through the governor's office to reach any staircase.",
+    "Turning left immediately after the mini-grand staircase leads to the Supreme Court offices.",
+    "On a plan this size, anchor on the rotunda first and work outward; judging every room against one fixed landmark prevents the similar offices from blurring together."
+   ],
+   "science": "Plan-shown work on a landmark building mirrors reading a pre-plan for a courthouse, school, or hospital: the drawing is too big to hold whole, so you navigate by anchors and chokepoints. Knowing which single room every exit route passes through — the governor's office here — is the same fact a crew needs about a stairwell lobby or a corridor junction: control or lose that point, and every route behind it changes.",
+   "what": "The capitol floor plan stays visible. The questions test landmark navigation on a big public building: identifying numbered rooms, judging distance and direction from the freight elevator and rotunda, and tracing forced routes."
+  },
+  "Facility Plan — From Memory": {
+   "details": [
+    "The Water Tanks Room is the listed room with no blast door leading to it.",
+    "From the Communications Room to the Water Tanks Room, the Control Room can be avoided by routing through the Controller's Room.",
+    "From the dormitories to the surface you pass through 3 blast doors.",
+    "The Filter and Intake Room is the most protected room by door count: reaching it means passing the first blast door, then the doors to the Decontamination Room and the Recreation & Dining Room, then the door from the Ventilation Plant Room.",
+    "The generator room is one of the least protected — only its own blast door plus the first one — despite sounding critical."
+   ],
+   "science": "Blast doors are compartmentation pushed to an extreme: each closed door is a barrier that slows fire, smoke, and pressure moving through the building, and the door count between a room and the exit is a rough measure of how protected — and how trapped — that room is. The same principle runs through ordinary fire buildings as fire doors and enclosed stairs: every rated door on your route buys time in both directions, protecting the room behind it and slowing your escape. Counting doors on a route, and knowing which rooms sit behind the most of them, is core orientation work in any large or underground structure.",
+   "what": "You memorize an underground-style facility plan — dormitories, control and communications rooms, water tanks, and a stairway to the surface — connected by blast doors, and answer from memory by counting doors and tracing routes."
+  },
+  "Facility Plan — Plan Shown": {
+   "details": [
+    "The Water Tanks Room has no blast door leading to it; it is protected by the same doors as the Ventilation Plant Room.",
+    "The route from the Communications Room to the Water Tanks Room can avoid the Control Room by passing through the Controller's Room instead.",
+    "Dormitories to the surface: 3 blast doors.",
+    "Most protected by door count is the Filter and Intake Room — four doors deep, through Decontamination and Recreation & Dining, then past the Ventilation Plant Room's door.",
+    "Least protected can hide in plain sight: the generator room needs only the first blast door plus its own, fewer than rooms that sound less important."
+   ],
+   "science": "Reading blast doors on a plan is reading the building's compartment plan: each door is a rated barrier, and tracing a route means counting how many barriers you cross and how many protect the room you are heading to. Firefighters use the same reading on ordinary buildings — fire doors, smoke doors, and enclosed stairways decide where smoke will bank up, which rooms stay tenable longest, and how many closed doors stand between a victim and the outside.",
+   "what": "The facility plan stays visible, with its blast doors marked. Questions test route tracing and door counting: which rooms lack a blast door, which rooms a route can skip, and which room sits behind the most doors."
+  },
+  "Furnished Plan — From Memory": {
+   "details": [
+    "The den is the only room with any view to the east, which also makes it the room for a sunrise view; the den sits next to a bathroom but has no door into it.",
+    "From the guest room desk, the quickest route to the washing machine runs through the living room — there is no passage through the bathroom or the closet, and the balcony route makes no sense.",
+    "Fire questions turn on direction: a stove fire on the west side of the kitchen spreading west leaves the entryway, on the kitchen's east side, safe.",
+    "Furniture is part of the memory load: the fire scenario starts from lamps beside the living room sofa, and their position decides which doorway is blocked.",
+    "Alternate-entry questions ask for a compass direction: with the guest room doorway blocked, entry is possible from the southeast."
+   ],
+   "science": "Furniture on a plan is not decoration for a searching firefighter. Sofas, desks, and beds are the obstacles and landmarks you meet crawling in low visibility, and a room's contents tell you its use when you cannot see it. These questions also drill compass discipline: sunrise means east-facing windows, and a fire spreading west makes the east side the safe side. Keeping compass directions attached to rooms in your mental map — not just left and right — is what lets a crew talk about a building the same way from any side.",
+   "what": "You memorize a furnished house plan — rooms plus furniture — and answer from memory: which room faces which direction, which rooms connect to a bathroom, and which routes and rooms stay safe as a fire spreads."
+  },
+  "OSE House Plan": {
+   "details": [
+    "The house has three bedrooms: Bedroom #1, Bedroom #2, and the Master Bedroom; and two bathrooms.",
+    "The laundry room sits closest to the back entrance; entering by the back entrance and facing north, the laundry is on your right (the east side).",
+    "The pantry is in the northeast corner of the house, at the north end of the kitchen.",
+    "The kitchen runs along the east side of the house, between the pantry and the dining area.",
+    "Bedroom #1 is the bedroom closest to the front entrance — it sits directly beside the foyer."
+   ],
+   "science": "This is the basic plan-reading drill the fire service builds on: fix the compass on the drawing first, then answer every 'which side' and 'which corner' question from the compass, not from the page. Room counts and positions are the raw material of a residential size-up — where the bedrooms are is where sleeping occupants will be found at night, and knowing the laundry and kitchen (common fire rooms) against the entrances tells a crew what they pass on the way in.",
+   "what": "A single-story house plan from the Louisiana Office of State Examiner firefighter study booklet. Questions ask you to count rooms and place features by compass direction: bedrooms, bathrooms, the laundry, the pantry, and the kitchen."
+  },
+  "OSE House — Fire Diagram": {
+   "details": [
+    "The fire origin symbol sits in the northwest corner of the living room; of the listed areas, the master bedroom is closest to it.",
+    "The smoke detector symbol appears in only one room: the master bedroom.",
+    "This diagram's house has four bedrooms — it is a different house from the OSE House Plan topic, which has three; count from the diagram in front of you, not from memory of the other plan.",
+    "The garage and porch area runs along the east side of the house; the bedroom in the northwest corner is the farthest room from it.",
+    "Legend questions are symbol hunts: find the symbol in the legend, then find where that symbol is drawn on the plan before comparing rooms."
+   ],
+   "science": "Reading a marked-up diagram — origin point, detector location — is the paper form of reading fire conditions. The origin tells you where the fire started and therefore what it has had time to involve; rooms nearest the origin are the most threatened and the first to check for extension. A detector shown in only one room is also realistic: detection coverage is uneven in real houses, and the rooms without detectors are the rooms where a sleeping occupant gets no early warning.",
+   "what": "A house diagram from the Louisiana Office of State Examiner study booklet, marked with two legend symbols: the origin of the fire and a smoke detector. Questions test reading the legend and judging which rooms sit closest to or farthest from marked points."
+  },
+  "OSE Third Floor Plan": {
+   "details": [
+    "The rescue to room 307: enter from the west stairwell, cross to the opposite wall, keep a hand on the wall heading south, and count doors — not counting the stairwell door, 308 is the first door and 307 is the second.",
+    "Storage Room A's closed door faces west, read off the diagram's compass.",
+    "Fire spreading from Storage Room A toward room 302 is moving northwest.",
+    "Room 305 sits directly across the hallway from room 301; room 302 occupies the northwest corner of the floor.",
+    "In the core blocks: Elevator 1 is closest to the east stairwell (north block), and Storage Room B is at the east end of the south block, beside Elevator 3."
+   ],
+   "science": "Wall-following is a real primary-search technique for zero visibility. A firefighter keeps one hand in contact with a wall so the wall becomes a continuous reference line: it guarantees a way back out, keeps the search pattern systematic instead of wandering, and turns doorways into countable events. The discipline in the question — do not count the stairwell door you entered by, then count every door your hand crosses — is exactly how a crew locates a numbered room they cannot see, and why the same wall is kept on the way out: reverse the count and the stairwell door is your exit.",
+   "what": "A third-floor apartment or hotel plan from the Louisiana Office of State Examiner study booklet: rooms 301–308 around a core of elevators, two storage rooms, and east and west stairwells. The lead question is a zero-visibility rescue by wall-following and door counting."
+  },
+  "Office Plan — From Memory": {
+   "details": [
+    "Offices 11 and 16 are the two windowless offices.",
+    "The fire cuts off five offices: offices 9 through 13.",
+    "Office 3 is the office with a view to both the north and the east.",
+    "The quickest way to the injured person is through the window of Office 14 — Office 8 is closer, but fire blocks that passage.",
+    "Office 9 can be reached only through a window; every inside approach is blocked by fire too severe to pass."
+   ],
+   "science": "Office floors test the judgment calls of a real search: the nearest route is not always a usable route. Office 8 is closest to the victim but fire sits on that path, so the answer moves to a window entry at Office 14. Windowless interior offices matter for the opposite reason — a victim or a firefighter inside one has no window escape and no natural light, and a crew searching them works fully on its mental map. Holding which offices are cut off, which have windows, and which entries stay open is exactly the picture an officer builds before sending anyone in.",
+   "what": "You memorize an office floor — numbered offices around shared rooms — and answer from memory: which offices have no windows, which are cut off by fire, and which entrance reaches a trapped person fastest."
+  },
+  "Office Plan — Plan Shown": {
+   "details": [
+    "Five offices are cut off by the fire: offices 9 through 13.",
+    "Office 3 has a view of both the north and the east.",
+    "The fastest entry to the injured individual is the window of Office 14; Office 8 is nearer, but the passage to it is blocked by fire.",
+    "Office 9 is reachable only through a window — all inside approaches are blocked by fire too severe for passage.",
+    "Route questions combine exits and turns: leaving the copy room by its southern exit, a right then an immediate left puts the conference room as the first door on the left."
+   ],
+   "science": "With the plan shown, the skill is disciplined tracing under time pressure: fix the fire's position first, mark which offices it cuts off, then judge entries by whether the route stays clear — not by distance alone. Direction questions (Office 3 seeing north and east) reward keeping the compass rose attached to the drawing the whole time, the same habit that lets a crew report a victim's location as a floor and a side of the building instead of 'over there'.",
+   "what": "The office floor plan stays in front of you. Questions test reading numbered offices under fire conditions: which are cut off, which have views in two directions, and which entry reaches a victim fastest."
+  },
+  "Townhouse Plan — From Memory": {
+   "details": [
+    "Entry points facing north total three: a door and a window on the first floor, and one window on the second floor.",
+    "No windows face west at all: first-floor windows face north and east, second-floor windows face north and south.",
+    "Vertical layout counts: the walk-in closet sits directly above the downstairs bathroom, so noise in the closet bothers the bathroom user below the most.",
+    "Two-story plans must be memorized as a stack — for each room, hold both its floor and its compass side."
+   ],
+   "science": "Counting windows and doors by direction is ventilation and access thinking. Before entry, a crew sizes up which openings face which way: windows are entry points, escape routes, and ventilation paths, and a side with no windows — the west side here — offers none of them. The stacked-room questions drill the other half of a multi-story mental map: what is above and below you, which matters when fire, water, or a collapse in one room threatens the room directly under or over it.",
+   "what": "You memorize a two-story townhouse plan and answer from memory: counting doors and windows by compass direction, and knowing which rooms sit directly above or below each other."
+  },
+  "Townhouse Plan — Plan Shown": {
+   "details": [
+    "Count entry points direction by direction: facing north there are three (first-floor door, first-floor window, second-floor window); do not credit the west side, which has no entry points at all.",
+    "Windows by floor: north and east on the first floor, north and south on the second; no window on either floor faces west.",
+    "For 'who is bothered most' questions, find the room directly below: the downstairs bathroom sits under the walk-in closet.",
+    "With the plan shown, the trap is blending the two floors together — check the floor a window or room belongs to before counting it."
+   ],
+   "science": "Reading a two-story plan is the paper version of a size-up: openings counted by compass side tell a crew where they can enter, vent, or expect fire to show, and a blank side tells them where none of that is possible. Stacked rooms matter for the same reason — fire and water move between floors, so knowing the bathroom sits directly under the closet is the same judgment as knowing which room is under a fire room before you commit a crew above it.",
+   "what": "The two-story townhouse plan stays visible while you answer. The questions test exact counting — doors and windows by compass direction — and reading which rooms stack on top of each other."
+  },
+  "Wall-Following Drills": {
+   "details": [
+    "Fourth-floor drill: doors on the east wall run stairwell, 410, 412, 414, 416. Not counting the stairwell door, Room 414 is the third door your hand passes.",
+    "Suites drill: you climb the stairs facing south, so walking the second-floor hallway your left hand is on the east wall; the east doors from the north are 210, 212, 214, making Suite 212 the second door on your left.",
+    "Both drills hinge on the same two rules: fix which wall your hand is on before you start counting, and never count the door you entered through.",
+    "Direction of travel sets left and right: walking south, left is east; the same hallway walked north would put the east wall on your right."
+   ],
+   "science": "These drills strip wall-following to its logic. In smoke, a firefighter's hand on a wall is a navigation instrument: contact gives a fixed reference, doorways are felt as breaks in the wall, and counting them converts distance into room numbers. The left/right reversal in the suites drill is the classic orientation trap — your left hand only stays on the same wall if you keep the same direction of travel, which is why search crews agree on a wall and a direction before entry and report locations by compass and door count, not by 'left' alone.",
+   "what": "Two text-only drills in the wall-following method: a hallway described in words, and you count doors by hand position to name the room you have reached. No diagram — the layout is built from the words alone."
+  }
+ },
+ "ff-tools.json": {
+  "Firefighting tools": {
+   "details": [
+    "The K-tool is a forcible-entry tool used with other tools to remove a cylinder lock and breach an outer door.",
+    "A pike pole finds hidden fire in attics and ceilings: thrust the point into the ceiling, turn so the hook catches the material, and pull down to open it up. The pick-head axe and sledge hammer in the same question only strike, and the wire and bolt cutters only cut.",
+    "The Denver tool (TNT tool) combines an axe, a sledgehammer, a ram, a D-handle, and a pry tool in one forcible-entry tool.",
+    "A pry axe enlarges openings, cuts through metal sheets, and twists off locks and latches.",
+    "The becket bend (sheet bend) is the knot used to tie two ropes together."
+   ],
+   "history": "Forcible entry tools exist because firefighters must get through locked doors fast without destroying more of the building than the fire will. The K-tool was developed in the 1970s by FDNY firefighter John Kehoe; it slips behind a lock cylinder so the cylinder can be pulled out and the lock opened from inside, leaving the door itself largely intact. Combination tools like the Denver (TNT) tool came from the same pressure: a crew member at a door may have only two hands, so one tool that strikes, pries, and rams saves trips back to the truck.",
+   "what": "Questions on the forcible-entry and overhaul tools firefighters carry, and one rope knot. Each tool is matched to the job it does at a fire: getting through doors and locks, opening ceilings, and tying ropes together."
+  },
+  "Levers and effort": {
+   "details": [
+    "First-class lever: the fulcrum is in the middle, with effort on one side and load on the other. Examples in the questions: a crowbar, scissors, pliers, and a seesaw.",
+    "Second-class lever: the load is in the middle, between the fulcrum at one end and the effort at the other. Examples: a nutcracker, a bottle opener, and a wheelbarrow.",
+    "Third-class lever: the effort is applied in the middle, between the fulcrum at one end and the load at the far end. Examples: tweezers, tongs, and pincers, which trade force for reach and precision.",
+    "A screwdriver is not a lever at all: turning a screw uses no fulcrum and no hinge movement.",
+    "Similar tools are told apart by the hinge point — middle of the arm for first class, at one end for second and third — which is why a nutcracker (second class) differs from pliers (first class). And across scissors, pliers, wrenches, and sledgehammers, the longer-handled version always needs less effort for the same result."
+   ],
+   "science": "The principle is torque: torque equals force times arm distance, measured from the pivot. Doubling the handle length doubles the torque from the same force, so long handles on scissors, pliers, wrenches, and sledgehammers produce a larger output force for the same effort. Lever class is just the arrangement of the same three parts: class 1 puts the fulcrum between effort and load, class 2 puts the load in the middle (always a force advantage), and class 3 puts the effort in the middle (always a reach and control advantage). The hand-gripper question adds a spring: a torsion spring resists twisting under the rule T = kΔα, so a lower spring constant k means less torque is needed for the same squeeze.",
+   "what": "Questions about the three classes of levers and about effort: given two versions of a tool, which one takes more force to do the same job. The deciding factor is always where the fulcrum, the load, and the effort sit."
+  },
+  "Tool grids": {
+   "details": [
+    "Holding work in place is the C-clamp's job: a C-shaped frame with an adjustable screw that tightens two pieces together. Wrenches and pliers only grip while you hold them.",
+    "A level tests whether a surface is horizontal or vertical; a square only tests for a right angle and cannot show level.",
+    "Pliers grip, bend, compress, pull, and cut with two opposing jaws; needle-nose pliers reach small places, slip-joint pliers open wider, and channel-lock pliers adjust to several opening positions.",
+    "Fasteners and their tools: a nut can only be tightened with a wrench while a wing nut is shaped for fingers; a crescent wrench adjusts by thumbscrew, unlike a socket wrench with changeable sockets; and a machine screw has a blunt end needing a pre-made hole, where a wood screw's sharp point cuts its own.",
+    "Metalwork tools in the grids include the ball-peen hammer and the hacksaw, a fine-toothed saw for cutting metal or plastic; a power drill and an electric saber saw are the grid tools that work on wood."
+   ],
+   "science": "Several grid tools work by simple physics. A level holds a slightly curved vial of liquid with an air bubble inside; the bubble always settles at the highest point, so it sits dead center only when the surface is level, and slides to one side when the surface tilts. Pliers and clamps are levers: the handles multiply the force of your hand at the jaws. A glass cutter works on annealed (regular) glass, scoring a groove the glass breaks along; tempered safety glass is made to shatter instead, so it cannot be cut this way. A glue gun melts solid glue sticks at roughly 250 to 450 degrees Fahrenheit, and the glue hardens again within seconds as it cools.",
+   "what": "Questions that show a numbered grid of tools and ask which numbered tool does a stated job, or which numbered tools share a property. You identify each tool by sight, then match it to the function."
+  },
+  "Tool identification and use": {
+   "details": [
+    "A putty knife is a flat, flexible blade used in construction for scraping and plastering; a utility knife is a sharp blade that retracts into a sheath and is used for general cutting.",
+    "A jack lifts heavy objects such as vehicles, most often with hydraulic power; a jackhammer is a pneumatic or electric hammer-chisel for digging and breaking.",
+    "A chisel has a sharp edge and is struck with a mallet to carve or cut wood, metal, or stone; a screwdriver is only a handle and a shaft, with no flattened cutting edge.",
+    "Hammers split by job: a sledgehammer's large flat head and long handle break down concrete, a claw hammer suits general carpentry, and a ball-peen hammer — one flat face, one rounded face — is made for pounding and forging metal.",
+    "A staple gun drives staples when pressed to a surface and needs no electricity, while a glue gun is electric and melts a glue cartridge; a soldering iron melts solder to repair electronic components on printed circuits, and a tenon saw's fine teeth suit precise one-handed woodwork."
+   ],
+   "science": "Tool shape follows the physics of the job. The sledgehammer's long handle increases swinging torque — torque is force times the distance from the pivot — so the head lands with far more force than a short-handled hammer swung the same way. The ball-peen hammer's rounded face spreads a blow over a small curved area, which shapes and forges metal instead of denting it flat. A glass cutter does not slice glass; its wheel scores a shallow slot, and the glass then breaks cleanly along that weakened line.",
+   "what": "Questions that show a common hand or power tool and ask you to name it or state its job. The skill is matching a tool's shape to its function."
+  }
+ },
+ "ff-3d-solids.json": {
+  "3D Perspectives": {
+   "details": [
+    "Every face is unique — even a plain white face is one specific face of this cube, not just \"a blank.\" Treat it as a named face.",
+    "Work with relations, not single faces: which face sits on the left of the diamond face, which face belongs at the front, which two faces can never appear together.",
+    "The correct option often reveals a face that was hidden in the first view — the bottom or the back. A hidden face is still fixed in place by its neighbors.",
+    "Eliminate option by option. Each wrong option breaks one relation: a face on the wrong side, the wrong face in front, or a face showing where its opposite should be."
+   ],
+   "science": "A cube's six faces form a fixed pattern of relations: each face has exactly one opposite face and four neighbors, and turning the cube cannot change that pattern. Any single view shows at most three faces, and three faces can only appear together if they meet at one corner of the real cube. An option that shows two opposite faces side by side, or a neighbor on the wrong side of a reference face, is geometrically impossible.",
+   "what": "A cube with six different faces is shown. Four options show cubes from other viewpoints. You pick the one option that can be the same cube seen from a different perspective."
+  },
+  "Advanced 2D and 3D Shapes": {
+   "details": [
+    "Count by vertical slices: cut the drawing into columns from left to right, count the boxes in each slice, and add the slices up — the worked examples run like 2 + 6 + 4 + 7 + 5 + 4 + 2 = 30.",
+    "Boxes hide behind and under other boxes. A column's visible height tells you how many boxes are stacked in it, including ones you cannot see directly.",
+    "\"Touches\" is defined in the question itself: boxes touch if they share at least one face or one edge. Meeting only at a corner (a vertex) does not count.",
+    "For the marked-box questions, count face contacts and edge contacts separately, then add them — one worked answer is 4 face contacts plus 7 edge contacts, for 11 touching boxes in all."
+   ],
+   "science": "This is counting in three dimensions from a flat drawing. The slice method works because the stack stands on a grid: every box belongs to exactly one vertical column, so adding the column heights counts each box once, seen or hidden. The touching rule is geometry as well — a shared face or edge is real contact along a surface or a line, while a shared corner is a single point with no contact at all, which is why the questions count it as no touch.",
+   "what": "A diagram shows equal-sized boxes piled in a stack, each box resting on the ground or on another box. Questions ask either how many boxes are in the whole stack, or how many other boxes touch one marked box."
+  },
+  "Assembly": {
+   "details": [
+    "Do not judge a whole picture at once. Pick one letter and check it across all five pictures, the way the worked explanations do — one letter often cuts the field down to two or three pictures.",
+    "Then check a second letter among the surviving pictures, then a third if needed, until only one picture is left standing.",
+    "Sometimes a single letter settles the question: only one of the five pictures joins that pair of ends at all.",
+    "Look at the part, not just the letter. A socket can be rounded on one side and square on the other, a plug part is pushed all the way in, and one part can carry two connection regions — joined ends must fit, not merely touch."
+   ],
+   "science": "Each letter pair is a constraint, and the correct picture is the only one that satisfies all the constraints at once — checking them in sequence is a process of elimination, not a guess at the finished object. The task also takes mental assembly: picturing how a part must turn in space so its lettered end meets its match, including ends that end up hidden inside the assembled object.",
+   "what": "Separate parts are shown with lettered ends. Ends carrying the same letter are meant to join. You choose the one picture, out of five, that shows the parts assembled so every pair of matching lettered ends is actually joined."
+  },
+  "Cubes": {
+   "details": [
+    "Pick a landmark — one distinctive cube or cluster, like a lone cube on top or a step at one end — and follow that feature from option to option.",
+    "Rotation changes what you can see: cubes hidden behind or underneath the object in the first view show up in another view. What never changes is how the cubes connect to each other.",
+    "The main trap is the mirror twin. Several questions plant an option that is the mirror image of the original, and it is always wrong: no rotation turns an object into its mirror image."
+   ],
+   "science": "Mental rotation turns an object in space while keeping its handedness — the clockwise order of its parts around any point stays the same. A mirror image reverses that order, which is why the twin can look almost identical yet never be the same object. Checking one lopsided feature — a branch that juts to one side of a column, for instance — exposes the mirror copy at once, because that feature sits on the wrong side.",
+   "what": "A solid object built from cubes is shown at the top. Five options show blocky objects from other angles. You pick the one that is the same object, only rotated."
+  },
+  "From 2D to 3D": {
+   "details": [
+    "Find the opposite faces first. In a straight run of faces in the net, faces with one face between them fold up opposite each other — and opposite faces can never appear side by side on the folded cube.",
+    "Next check the neighbors: for the three faces an option shows together, confirm they meet in the same arrangement around their shared corner as the net dictates.",
+    "Patterns carry direction. Lines, diagonals, and U-shapes must point the way the fold puts them — several options fail on a pattern's orientation alone.",
+    "Markings that run parallel across faces of the net stay parallel on the cube. An option that shows those lines meeting rules itself out."
+   ],
+   "science": "Folding a net is a fixed mapping: each face swings around its shared edge by 90 degrees, so which faces end up adjacent, opposite, or upside-down relative to each other is decided by the flat layout before any folding happens. Opposite-face checks use the strongest constraint first — two faces either can or cannot be neighbors — and orientation checks then settle the rest, which is why the worked explanations eliminate most options without ever fully folding the cube.",
+   "what": "A flat cube net is shown — six patterned faces laid out flat, joined edge to edge. You pick which of four folded cubes that net can actually make."
+  },
+  "Rotated Shapes": {
+   "details": [
+    "Judge the corner, not the dot's place on the screen. After a rotation the dot can appear higher, lower, left, or right — what matters is which corner of the object carries it.",
+    "Identify the corner by its neighborhood: the edges and faces that meet there. Follow those surrounding parts, not the dot's position on the page.",
+    "Check both objects before answering. An option fails if even one of the two dots sits on the wrong corner.",
+    "A symmetrical object can look as if it has not rotated at all, even when it has — its marked corner may still be the corner that matches the model."
+   ],
+   "science": "A corner — a vertex — is defined by the faces and edges that meet at it, and rotation never changes that local structure; it only changes the direction the corner points on the page. That is why the worked explanations anchor on the surfaces around the dot: the local geometry of a vertex is rotation-proof, while its screen position is not. Matching vertices by their neighborhoods is the same skill as recognizing a tool or a fitting from an unfamiliar angle.",
+   "what": "Two separate objects are shown, each with a dot placed on one corner. The five options show the same two objects rotated. You pick the option where the dot sits on the corresponding corner of both objects."
+  }
+ },
+ "ff-adding-mirror.json": {
+  "Adding Shapes 1": {
+   "details": [
+    "Match letters first: the side marked A joins the other side marked A, and so on. The letters fix the join — not your guess about what looks right.",
+    "A joined edge disappears inside the new shape, so the combined outline is not just the pieces' outlines added together.",
+    "Build the shape in your head one join at a time: picture the first two pieces joined, hold that outline, then add the next piece.",
+    "Wrong options usually join the right pieces at the wrong side, or flip one piece over. Check each piece's position and facing, not just the overall outline."
+   ],
+   "science": "This is mental composition: holding each piece's exact size and proportions in mind while sliding and turning it into place. The moves allowed are rigid — a piece can be moved or rotated in the plane, but never stretched, shrunk, or mirrored — so the real work is tracking which edges vanish inside the combined figure and which edges stay on its outside boundary.",
+   "what": "Several separate flat shapes are shown with letters beside their edges. The letters mark exactly which sides join together. You pick the option that shows the one combined shape after the pieces are joined at the matching letters."
+  },
+  "Adding Shapes 2": {
+   "details": [
+    "With five options, do not hunt for the right one directly. Eliminate: check the joins letter by letter and cross out any option that gets one join wrong.",
+    "A wrong join changes the outline in one local spot. Compare corner by corner and edge by edge instead of judging the whole silhouette at a glance.",
+    "A flipped piece is the classic trap: it can fill the same space but joins as a mirror image, which the letters do not allow.",
+    "Fix one pair of pieces first — the two joined at the first letter — and keep only the options that show that pair correctly before checking the next letter."
+   ],
+   "science": "Near-miss options exploit the way the eye judges a whole outline faster than its parts. The counter is the geometry of the join itself: two edges can only join if they have the same length and meet at the angle the combined outline needs. Checking joins one constraint at a time turns a hard visual search into a short list of yes-or-no tests, which is why elimination beats first impressions on these items.",
+   "what": "The same joining task as Adding Shapes 1 — separate shapes with lettered edges, and you pick the option showing the pieces joined at the matching letters — but here there are five options, so several wrong options come close."
+  },
+  "Adding Shapes 3": {
+   "details": [
+    "Start from the biggest or most distinctive piece and treat it as the anchor. Place the other pieces around it in the order the letters give.",
+    "Joins chain together: the shape made by the first two pieces becomes the base the third piece attaches to, so an early mistake carries through the whole figure.",
+    "Count the pieces in each option. The combined shape must contain every given piece exactly once — no piece missing, none used twice.",
+    "Before settling, trace the full outline of your chosen option and check that every outside edge belongs to some piece's unjoined side."
+   ],
+   "science": "Chained joins are a working-memory task as much as a visual one: each join changes the outline the next piece must fit against. The reliable method mirrors how the shape is actually built — fix the relative position of two pieces, then treat that pair as one rigid piece for the next join. Rotations and slides stay rigid throughout, so any option that quietly resizes or mirrors one piece can be ruled out on that ground alone.",
+   "what": "Separate flat shapes with lettered edges are shown, and you pick the option that shows all the pieces joined at the matching letters to form one combined shape."
+  },
+  "Adding Shapes 4": {
+   "details": [
+    "With no letters to guide you, match edges by length and angle: a long straight edge can only join an edge of the same length, and a slanted edge needs its matching slant.",
+    "Anchor on the largest piece and test how each smaller piece can attach to it. Most pieces fit in only one or two ways.",
+    "The combined outline uses every piece. If an option leaves a notch that no remaining piece can fill, it is wrong.",
+    "Check the inside lines too: where two pieces join, the shared edge may still show as a line inside the combined shape."
+   ],
+   "science": "Without letters, the fit is decided by congruence — equal lengths and equal angles. Two edges that join must be exact matches, so the puzzle is solved by the same rule that governs tiling: shapes fit where their boundaries complement each other, and any gap or overlap means the arrangement is impossible. Estimating each piece's area also helps: the combined shape's area is exactly the pieces' areas added together, so an option that is visibly too big or too small is out.",
+   "what": "Pieces are shown without lettered join marks, under the instruction \"Choose the correct shape.\" You have to work out how the pieces fit together edge to edge, then pick the option that shows the single shape they form."
+  },
+  "Mirror Images": {
+   "details": [
+    "A mirror image keeps the same proportions and colors as the original. Only the side flips — an option that resizes or recolors anything is wrong.",
+    "An option identical to the original is wrong, unless the shape is symmetrical — a symmetrical shape is its own mirror image.",
+    "Turned upside down is not a mirror image. Mirroring flips side to side, not top to bottom.",
+    "Details travel with the flip: an arrow reverses its direction, and a mark sitting in one corner appears in the opposite corner.",
+    "Count the parts. A mirror image has exactly the same elements as the original — an option with an extra ball, a missing piece, or parts touching that did not touch before is out."
+   ],
+   "science": "A mirror reflection reverses handedness. Turning a shape in the plane can move it anywhere, but no rotation can turn a left-handed arrangement into its right-handed mirror twin — that is why the identical copy and the upside-down copy both fail. The one exception proves the rule: a shape with a line of symmetry maps onto itself when flipped, so for that shape alone the unchanged option can be correct.",
+   "what": "You are shown a shape and must choose its mirror image — the shape as it would look in a mirror. Left and right swap places; top and bottom stay where they are."
+  }
+ }
+}
